@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  FileJson,
   FileSpreadsheet,
   Fingerprint,
   Hash,
@@ -99,5 +100,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "convert export excel flatten",
     accepts: ["json"],
     load: () => import("./json-to-csv"),
+  },
+  {
+    slug: "csv-to-json",
+    name: "CSV to JSON",
+    summary: "Turn a table into JSON.",
+    icon: FileJson,
+    keywords: "convert parse excel",
+    accepts: ["text", "csv"],
+    load: () => import("./csv-to-json"),
   },
 ];
