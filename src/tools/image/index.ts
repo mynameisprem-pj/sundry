@@ -10,6 +10,7 @@ import {
   FileCode,
   FileImage,
   Frame,
+  Gamepad2,
   Gauge,
   Grid3x3,
   IdCard,
@@ -306,5 +307,14 @@ export const imageTools: ToolEntry[] = [
     icon: ImagePlus,
     keywords: "dummy blank sample mockup generator",
     load: () => import("./placeholder-image"),
+  },
+  {
+    slug: "pixelate-image",
+    name: "Pixel art",
+    summary: "Turn a picture into chunky blocks.",
+    icon: Gamepad2,
+    keywords: "pixelate 8 bit retro photo",
+    accepts: ["image"],
+    load: () => import("./pixelate-image"),
   },
 ];
