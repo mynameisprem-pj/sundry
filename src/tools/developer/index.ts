@@ -27,6 +27,7 @@ import {
   ServerCrash,
   SquareStack,
   Tags,
+  Terminal,
   Ticket,
   Unlink,
 } from "lucide-react";
@@ -298,5 +299,13 @@ export const developerTools: ToolEntry[] = [
     icon: Proportions,
     keywords: "16:9 resolution width height screen video",
     load: () => import("./aspect-ratio-calculator"),
+  },
+  {
+    slug: "chmod-calculator",
+    name: "Chmod calculator",
+    summary: "Linux file permissions made clear.",
+    icon: Terminal,
+    keywords: "unix permissions 755 644 rwx",
+    load: () => import("./chmod-calculator"),
   },
 ];
