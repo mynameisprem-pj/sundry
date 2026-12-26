@@ -1,4 +1,5 @@
 import {
+  Baby,
   Cake,
   Calculator,
   CalendarPlus,
@@ -101,5 +102,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Flame,
     keywords: "bmr tdee diet weight loss food energy",
     load: () => import("./calorie-calculator"),
+  },
+  {
+    slug: "due-date-calculator",
+    name: "Pregnancy due date",
+    summary: "Estimate a due date and weeks so far.",
+    icon: Baby,
+    keywords: "pregnancy baby weeks trimester",
+    load: () => import("./due-date-calculator"),
   },
 ];
