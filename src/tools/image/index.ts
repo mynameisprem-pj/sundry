@@ -2,6 +2,7 @@ import {
   AppWindow,
   CircleUser,
   ClipboardPaste,
+  Columns2,
   Crop,
   Eraser,
   EyeOff,
@@ -240,5 +241,13 @@ export const imageTools: ToolEntry[] = [
     keywords: "color picker palette eyedropper hex rgb photo",
     accepts: ["image"],
     load: () => import("./pick-colour-from-image"),
+  },
+  {
+    slug: "compare-images",
+    name: "Compare images",
+    summary: "Slide between two pictures.",
+    icon: Columns2,
+    keywords: "before after difference slider photo",
+    load: () => import("./compare-images"),
   },
 ];
