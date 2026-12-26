@@ -8,6 +8,7 @@ import {
   Images,
   LayoutGrid,
   Lock,
+  LockOpen,
   PenLine,
   RotateCw,
   Split,
@@ -122,5 +123,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "protect encrypt secure password",
     accepts: ["pdf"],
     load: () => import("./protect-pdf"),
+  },
+  {
+    slug: "unlock-pdf",
+    name: "Unlock PDF",
+    summary: "Remove a password you know.",
+    icon: LockOpen,
+    keywords: "decrypt remove password open bank statement",
+    accepts: ["pdf"],
+    load: () => import("./unlock-pdf"),
   },
 ];
