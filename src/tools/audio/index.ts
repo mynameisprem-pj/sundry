@@ -2,6 +2,7 @@ import {
   Mic,
   RefreshCcw,
   Scissors,
+  Volume2,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -31,5 +32,14 @@ export const audioTools: ToolEntry[] = [
     icon: Mic,
     keywords: "sound audio memo record microphone",
     load: () => import("./voice-recorder"),
+  },
+  {
+    slug: "text-to-speech",
+    name: "Text to speech",
+    summary: "Hear any text read aloud.",
+    icon: Volume2,
+    keywords: "tts read aloud voice speak listen",
+    accepts: ["text"],
+    load: () => import("./text-to-speech"),
   },
 ];
