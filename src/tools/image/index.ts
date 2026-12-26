@@ -5,6 +5,7 @@ import {
   Gauge,
   RefreshCcw,
   Scaling,
+  ScanText,
   Shrink,
   Smartphone,
 } from "lucide-react";
@@ -82,5 +83,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "iphone apple heif photo convert picture",
     accepts: ["image"],
     load: () => import("./heic-to-jpg"),
+  },
+  {
+    slug: "image-to-text",
+    name: "Image to text",
+    summary: "Copy the words out of a photo or scan.",
+    icon: ScanText,
+    keywords: "ocr extract read picture scan screenshot photo copy hindi",
+    accepts: ["image"],
+    load: () => import("./image-to-text"),
   },
 ];
