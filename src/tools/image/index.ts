@@ -3,6 +3,7 @@ import {
   Crop,
   Eraser,
   EyeOff,
+  Frame,
   Gauge,
   Grid3x3,
   IdCard,
@@ -172,5 +173,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "instagram grid carousel slice photo parts tiles",
     accepts: ["image"],
     load: () => import("./split-image"),
+  },
+  {
+    slug: "fit-image-to-shape",
+    name: "Fit image without cropping",
+    summary: "Add a border or blurred edges to fill a square or story.",
+    icon: Frame,
+    keywords: "instagram square no crop padding border story background photo",
+    accepts: ["image"],
+    load: () => import("./fit-image-to-shape"),
   },
 ];
