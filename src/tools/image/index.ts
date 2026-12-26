@@ -1,4 +1,5 @@
 import {
+  AppWindow,
   CircleUser,
   ClipboardPaste,
   Crop,
@@ -192,5 +193,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "circle crop profile avatar photo radius dp",
     accepts: ["image"],
     load: () => import("./round-corners"),
+  },
+  {
+    slug: "screenshot-frame",
+    name: "Screenshot frame",
+    summary: "Put a screenshot on a colourful background.",
+    icon: AppWindow,
+    keywords: "beautify mockup browser gradient shadow picture",
+    accepts: ["image"],
+    load: () => import("./screenshot-frame"),
   },
 ];
