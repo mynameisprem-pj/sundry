@@ -6,6 +6,7 @@ import {
   ChartBarDecreasing,
   Diff,
   FileText,
+  FlipHorizontal,
   Keyboard,
   LetterText,
   ListPlus,
@@ -168,5 +169,14 @@ export const textTools: ToolEntry[] = [
     keywords: "prefix suffix number bullet join comma list",
     accepts: ["text"],
     load: () => import("./add-to-lines"),
+  },
+  {
+    slug: "reverse-text",
+    name: "Reverse text",
+    summary: "Flip letters, words or lines.",
+    icon: FlipHorizontal,
+    keywords: "backwards mirror",
+    accepts: ["text"],
+    load: () => import("./reverse-text"),
   },
 ];
