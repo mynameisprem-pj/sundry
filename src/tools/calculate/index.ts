@@ -1,5 +1,6 @@
 import {
   Baby,
+  BriefcaseBusiness,
   Cake,
   Calculator,
   CalendarPlus,
@@ -146,5 +147,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Wallet,
     keywords: "hourly wage monthly annual pay income ctc",
     load: () => import("./salary-calculator"),
+  },
+  {
+    slug: "work-hours-calculator",
+    name: "Work hours",
+    summary: "Add up a shift, minus breaks.",
+    icon: BriefcaseBusiness,
+    keywords: "timesheet shift hours overtime clock in out",
+    load: () => import("./work-hours-calculator"),
   },
 ];
