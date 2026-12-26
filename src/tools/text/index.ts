@@ -3,6 +3,7 @@ import {
   BrushCleaning,
   CaseSensitive,
   Diff,
+  FileText,
   LetterText,
   ListX,
   NotebookPen,
@@ -110,5 +111,14 @@ export const textTools: ToolEntry[] = [
     icon: Sparkles,
     keywords: "font generator stylish instagram bio unicode bold italic cursive upside down",
     load: () => import("./fancy-text"),
+  },
+  {
+    slug: "markdown-editor",
+    name: "Markdown editor",
+    summary: "Write with a live preview, then print.",
+    icon: FileText,
+    keywords: "md preview readme html pdf",
+    accepts: ["text"],
+    load: () => import("./markdown-editor"),
   },
 ];
