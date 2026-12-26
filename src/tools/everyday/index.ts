@@ -2,6 +2,7 @@ import {
   AlarmClock,
   CloudSun,
   FerrisWheel,
+  Globe,
   ListTodo,
   MessageCircle,
   QrCode,
@@ -105,5 +106,13 @@ export const everydayTools: ToolEntry[] = [
     icon: AlarmClock,
     keywords: "focus study productivity timer break",
     load: () => import("./pomodoro-timer"),
+  },
+  {
+    slug: "world-clock",
+    name: "World clock",
+    summary: "See the time in many places at once.",
+    icon: Globe,
+    keywords: "time zones cities now clock",
+    load: () => import("./world-clock"),
   },
 ];
