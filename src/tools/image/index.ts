@@ -8,6 +8,7 @@ import {
   Eraser,
   EyeOff,
   FileCode,
+  FileImage,
   Frame,
   Gauge,
   Grid3x3,
@@ -288,5 +289,13 @@ export const imageTools: ToolEntry[] = [
     keywords: "encode data uri embed inline picture",
     accepts: ["image"],
     load: () => import("./image-to-base64"),
+  },
+  {
+    slug: "base64-to-image",
+    name: "Base64 to image",
+    summary: "Turn a data URL back into a picture.",
+    icon: FileImage,
+    keywords: "decode data uri picture png",
+    load: () => import("./base64-to-image"),
   },
 ];
