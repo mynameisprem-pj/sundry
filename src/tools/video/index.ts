@@ -1,6 +1,7 @@
 import {
   Download,
   FileMusic,
+  RefreshCcw,
   Scissors,
   Shrink,
 } from "lucide-react";
@@ -43,5 +44,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "extract audio music convert mp4 song",
     accepts: ["video"],
     load: () => import("./video-to-mp3"),
+  },
+  {
+    slug: "convert-video",
+    name: "Convert video",
+    summary: "Switch between MP4, WebM, MOV, MKV and AVI.",
+    icon: RefreshCcw,
+    keywords: "format change mp4 webm mov mkv avi",
+    accepts: ["video"],
+    load: () => import("./convert-video"),
   },
 ];
