@@ -9,6 +9,7 @@ import {
   Gauge,
   Grid3x3,
   IdCard,
+  Info,
   Laugh,
   LayoutGrid,
   PenTool,
@@ -220,5 +221,14 @@ export const imageTools: ToolEntry[] = [
     icon: PenTool,
     keywords: "draw drawing paint sketch doodle notes board",
     load: () => import("./whiteboard"),
+  },
+  {
+    slug: "photo-details",
+    name: "Photo details",
+    summary: "See and remove hidden data such as location.",
+    icon: Info,
+    keywords: "exif metadata gps location camera remove picture privacy strip",
+    accepts: ["image"],
+    load: () => import("./photo-details"),
   },
 ];
