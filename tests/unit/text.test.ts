@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { decodeBase64, encodeBase64 } from "@/lib/base64";
+import { closedSite } from "@/lib/closed-sites";
 import { contrast, hexToRgb, hslToRgb, rgbToHex, rgbToHsl } from "@/lib/colour";
 import { jsonToTypes, parseJson } from "@/lib/json";
 import { cleanLink } from "@/lib/links";
@@ -48,6 +49,11 @@ describe("links", () => {
   });
   it.each(["https://youtu.be/dQw4w9WgXcQ?t=3", "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtube.com/shorts/dQw4w9WgXcQ"])("finds the id in %s", (link) => expect(youtubeId(link)).toBe("dQw4w9WgXcQ"));
   it("ignores other sites", () => expect(youtubeId("https://example.com/watch?v=dQw4w9WgXcQ")).toBeNull());
+});
+
+describe("closed sites", () => {
+  it.each([["https://youtu.be/dQw4w9WgXcQ", "YouTube"], ["m.youtube.com/watch?v=dQw4w9WgXcQ", "YouTube"], ["https://www.instagram.com/reel/abc/", "Instagram"], ["https://fb.watch/abc", "Facebook"], ["https://vm.tiktok.com/x", "TikTok"]])("knows %s", (link, name) => expect(closedSite(link)?.name).toBe(name));
+  it.each(["", "hello there", "https://example.com/youtube.com.mp4", "https://notyoutube.com/a", "https://youtube.com.evil.com/"])("leaves %s alone", (link) => expect(closedSite(link)).toBeNull());
 });
 
 describe("colours", () => {

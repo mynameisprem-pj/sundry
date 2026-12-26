@@ -1,11 +1,10 @@
 import { NextResponse } from "next/server";
+import { closedSite } from "@/lib/closed-sites";
 import { findMedia, isMediaType, mediaName, type MediaItem } from "@/lib/server/media-page";
 import { parsePublicUrl, readText, requireSameOrigin, RequestError, safeRequest } from "@/lib/server/safe-request";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
-
-const CLOSED = /(^|\.)(youtube\.com|youtu\.be|netflix\.com|primevideo\.com|hotstar\.com|instagram\.com|facebook\.com|fb\.watch|tiktok\.com|spotify\.com)$/i;
 
 const typeOf = (value = "") => value.split(";")[0].trim().toLowerCase();
 
@@ -32,7 +31,7 @@ export async function GET(request: Request) {
   try {
     requireSameOrigin(request);
     const url = parsePublicUrl(new URL(request.url).searchParams.get("url") ?? "");
-    if (CLOSED.test(url.hostname)) throw new RequestError("This site does not allow downloads, so its videos cannot be saved here.", 422);
+    if (closedSite(url.href)) throw new RequestError("This site does not allow downloads, so its videos cannot be saved here.", 422);
 
     const page = await safeRequest(url);
     const type = typeOf(page.headers["content-type"]);
