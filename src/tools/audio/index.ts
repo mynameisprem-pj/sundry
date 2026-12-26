@@ -5,6 +5,7 @@ import {
   Mic,
   MicVocal,
   RefreshCcw,
+  Rewind,
   Scissors,
   Volume1,
   Volume2,
@@ -91,5 +92,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "gaps pauses podcast lecture shorten",
     accepts: ["audio"],
     load: () => import("./remove-silence"),
+  },
+  {
+    slug: "reverse-audio",
+    name: "Reverse audio",
+    summary: "Play sound backwards.",
+    icon: Rewind,
+    keywords: "backwards song",
+    accepts: ["audio"],
+    load: () => import("./reverse-audio"),
   },
 ];
