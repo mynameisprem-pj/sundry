@@ -1,4 +1,5 @@
 import {
+  Cake,
   Calculator,
   Landmark,
   Percent,
@@ -29,5 +30,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Landmark,
     keywords: "home car personal loan mortgage interest payment amortization emi",
     load: () => import("./emi-calculator"),
+  },
+  {
+    slug: "age-calculator",
+    name: "Age calculator",
+    summary: "Exact age and the next birthday.",
+    icon: Cake,
+    keywords: "birthday date of birth years old dob",
+    load: () => import("./age-calculator"),
   },
 ];
