@@ -8,6 +8,7 @@ import {
   Music,
   Proportions,
   RefreshCcw,
+  RotateCw,
   Scissors,
   Shrink,
   VolumeX,
@@ -122,5 +123,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "fast slow motion timelapse",
     accepts: ["video"],
     load: () => import("./video-speed"),
+  },
+  {
+    slug: "rotate-video",
+    name: "Rotate video",
+    summary: "Fix a sideways clip or mirror it.",
+    icon: RotateCw,
+    keywords: "turn flip mirror sideways",
+    accepts: ["video"],
+    load: () => import("./rotate-video"),
   },
 ];
