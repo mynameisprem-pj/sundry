@@ -1,5 +1,6 @@
 import {
   Crop,
+  Eraser,
   Gauge,
   RefreshCcw,
   Scaling,
@@ -52,5 +53,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture format jpg jpeg png webp change bmp gif avif",
     accepts: ["image"],
     load: () => import("./convert-image"),
+  },
+  {
+    slug: "remove-background",
+    name: "Remove background",
+    summary: "Cut out a person or an object from a photo.",
+    icon: Eraser,
+    keywords: "photo picture transparent bg cutout erase png",
+    accepts: ["image"],
+    load: () => import("./remove-background"),
   },
 ];
