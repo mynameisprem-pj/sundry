@@ -4,6 +4,7 @@ import {
   Eraser,
   EyeOff,
   Gauge,
+  Grid3x3,
   IdCard,
   Laugh,
   LayoutGrid,
@@ -162,5 +163,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "collage merge combine photos pictures together stitch",
     accepts: ["image"],
     load: () => import("./collage-maker"),
+  },
+  {
+    slug: "split-image",
+    name: "Split image",
+    summary: "Cut a picture into a grid of tiles.",
+    icon: Grid3x3,
+    keywords: "instagram grid carousel slice photo parts tiles",
+    accepts: ["image"],
+    load: () => import("./split-image"),
   },
 ];
