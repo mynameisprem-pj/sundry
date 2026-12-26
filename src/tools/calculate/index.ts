@@ -1,6 +1,7 @@
 import {
   Baby,
   Binary,
+  Box,
   BriefcaseBusiness,
   Cake,
   Calculator,
@@ -227,5 +228,13 @@ export const calculateTools: ToolEntry[] = [
     icon: SquareFunction,
     keywords: "equation roots algebra math",
     load: () => import("./quadratic-solver"),
+  },
+  {
+    slug: "area-and-volume-calculator",
+    name: "Area and volume",
+    summary: "Measure common shapes.",
+    icon: Box,
+    keywords: "geometry circle rectangle triangle cylinder sphere cone surface",
+    load: () => import("./area-and-volume-calculator"),
   },
 ];
