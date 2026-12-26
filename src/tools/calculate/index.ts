@@ -5,6 +5,7 @@ import {
   Calculator,
   CalendarPlus,
   CalendarRange,
+  Clock,
   Flame,
   Goal,
   Landmark,
@@ -155,5 +156,13 @@ export const calculateTools: ToolEntry[] = [
     icon: BriefcaseBusiness,
     keywords: "timesheet shift hours overtime clock in out",
     load: () => import("./work-hours-calculator"),
+  },
+  {
+    slug: "time-calculator",
+    name: "Time calculator",
+    summary: "Add and subtract hours and minutes.",
+    icon: Clock,
+    keywords: "add hours minutes seconds duration total",
+    load: () => import("./time-calculator"),
   },
 ];
