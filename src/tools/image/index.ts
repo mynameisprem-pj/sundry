@@ -1,6 +1,7 @@
 import {
   Crop,
   Scaling,
+  Shrink,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -22,5 +23,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture dimensions pixels scale bigger smaller enlarge shrink",
     accepts: ["image"],
     load: () => import("./resize-image"),
+  },
+  {
+    slug: "compress-image",
+    name: "Compress image",
+    summary: "Make pictures smaller to send or upload.",
+    icon: Shrink,
+    keywords: "photo picture reduce size kb mb optimize shrink jpg jpeg whatsapp email",
+    accepts: ["image"],
+    load: () => import("./compress-image"),
   },
 ];
