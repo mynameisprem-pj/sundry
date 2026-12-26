@@ -1,6 +1,7 @@
 import {
   FileLock,
   KeyRound,
+  Link2,
   MessageSquareLock,
   ShieldQuestionMark,
   WholeWord,
@@ -49,5 +50,14 @@ export const privacyTools: ToolEntry[] = [
     icon: MessageSquareLock,
     keywords: "encrypt decrypt secret aes message",
     load: () => import("./encrypt-text"),
+  },
+  {
+    slug: "clean-link",
+    name: "Clean a link",
+    summary: "Remove tracking from a web address.",
+    icon: Link2,
+    keywords: "tracking utm fbclid url remove shorten privacy",
+    accepts: ["url"],
+    load: () => import("./clean-link"),
   },
 ];
