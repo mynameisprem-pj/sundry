@@ -1,5 +1,6 @@
 import {
   KeyRound,
+  ShieldQuestionMark,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -11,5 +12,14 @@ export const privacyTools: ToolEntry[] = [
     icon: KeyRound,
     keywords: "random secure strong create",
     load: () => import("./password-generator"),
+  },
+  {
+    slug: "password-strength",
+    name: "Password checker",
+    summary: "See how strong it is, and if it has leaked.",
+    icon: ShieldQuestionMark,
+    keywords: "strength test leaked breach pwned hacked",
+    network: "Strength is checked here. The leak check sends 5 characters of a scrambled hash to Have I Been Pwned, never the password.",
+    load: () => import("./password-strength"),
   },
 ];
