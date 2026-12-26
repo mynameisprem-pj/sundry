@@ -1,4 +1,5 @@
 import {
+  AlarmClock,
   CloudSun,
   FerrisWheel,
   ListTodo,
@@ -96,5 +97,13 @@ export const everydayTools: ToolEntry[] = [
     icon: ReceiptText,
     keywords: "bill receipt quotation estimate business pdf generator",
     load: () => import("./invoice-maker"),
+  },
+  {
+    slug: "pomodoro-timer",
+    name: "Pomodoro timer",
+    summary: "Work in focused rounds with breaks.",
+    icon: AlarmClock,
+    keywords: "focus study productivity timer break",
+    load: () => import("./pomodoro-timer"),
   },
 ];
