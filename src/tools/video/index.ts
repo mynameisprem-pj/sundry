@@ -3,6 +3,7 @@ import {
   Combine,
   Download,
   FileMusic,
+  Film,
   Gauge,
   ImagePlay,
   MonitorPlay,
@@ -152,5 +153,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "screenshot frame grab still snapshot extract",
     accepts: ["video"],
     load: () => import("./video-frame"),
+  },
+  {
+    slug: "gif-to-video",
+    name: "GIF to video",
+    summary: "Make a GIF into a small MP4.",
+    icon: Film,
+    keywords: "mp4 convert animated",
+    accepts: ["image"],
+    load: () => import("./gif-to-video"),
   },
 ];
