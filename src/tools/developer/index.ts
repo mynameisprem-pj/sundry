@@ -3,6 +3,7 @@ import {
   Braces,
   Code,
   CodeXml,
+  Database,
   FileCog,
   FileJson,
   FileSpreadsheet,
@@ -139,5 +140,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "interface types generate ts schema",
     accepts: ["json"],
     load: () => import("./json-to-typescript"),
+  },
+  {
+    slug: "sql-formatter",
+    name: "SQL formatter",
+    summary: "Make a query easy to read.",
+    icon: Database,
+    keywords: "beautify query mysql postgres pretty",
+    accepts: ["text"],
+    load: () => import("./sql-formatter"),
   },
 ];
