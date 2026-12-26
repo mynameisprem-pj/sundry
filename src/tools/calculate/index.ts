@@ -13,6 +13,7 @@ import {
   Clock,
   Divide,
   Flame,
+  Footprints,
   Fuel,
   Goal,
   GraduationCap,
@@ -272,5 +273,13 @@ export const calculateTools: ToolEntry[] = [
     icon: ShoppingCart,
     keywords: "unit price compare grocery cheaper shopping",
     load: () => import("./unit-price-comparison"),
+  },
+  {
+    slug: "running-pace-calculator",
+    name: "Running pace",
+    summary: "Work out pace, speed and race times.",
+    icon: Footprints,
+    keywords: "run marathon km mile speed race jogging",
+    load: () => import("./running-pace-calculator"),
   },
 ];
