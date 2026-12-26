@@ -7,6 +7,7 @@ import {
   Hourglass,
   LandPlot,
   Ruler,
+  SpellCheck,
   Thermometer,
   Weight,
 } from "lucide-react";
@@ -93,5 +94,13 @@ export const convertTools: ToolEntry[] = [
     icon: Hourglass,
     keywords: "seconds minutes hours days weeks convert time",
     load: () => import("./duration-converter"),
+  },
+  {
+    slug: "number-to-words",
+    name: "Number to words",
+    summary: "Write an amount out for a cheque.",
+    icon: SpellCheck,
+    keywords: "cheque check amount rupees spell lakh crore",
+    load: () => import("./number-to-words"),
   },
 ];
