@@ -1,5 +1,6 @@
 import {
   ArrowDownAZ,
+  BookOpenCheck,
   BrushCleaning,
   CaseSensitive,
   Diff,
@@ -120,5 +121,14 @@ export const textTools: ToolEntry[] = [
     keywords: "md preview readme html pdf",
     accepts: ["text"],
     load: () => import("./markdown-editor"),
+  },
+  {
+    slug: "readability-checker",
+    name: "Readability checker",
+    summary: "Find out how easy your writing is to read.",
+    icon: BookOpenCheck,
+    keywords: "flesch grade reading level score plain english",
+    accepts: ["text"],
+    load: () => import("./readability-checker"),
   },
 ];
