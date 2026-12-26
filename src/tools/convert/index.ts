@@ -1,6 +1,7 @@
 import {
   Banknote,
   Ruler,
+  Thermometer,
   Weight,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -30,5 +31,13 @@ export const convertTools: ToolEntry[] = [
     icon: Weight,
     keywords: "mass kg lb pound gram ounce stone tola",
     load: () => import("./weight-converter"),
+  },
+  {
+    slug: "temperature-converter",
+    name: "Temperature converter",
+    summary: "Celsius, Fahrenheit and Kelvin.",
+    icon: Thermometer,
+    keywords: "celsius fahrenheit kelvin fever heat",
+    load: () => import("./temperature-converter"),
   },
 ];
