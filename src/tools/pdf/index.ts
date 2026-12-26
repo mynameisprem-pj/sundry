@@ -1,5 +1,6 @@
 import {
   Combine,
+  Crop,
   FileDown,
   FileImage,
   FileMinus,
@@ -152,5 +153,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "confidential draft copyright text",
     accepts: ["pdf"],
     load: () => import("./watermark-pdf"),
+  },
+  {
+    slug: "crop-pdf",
+    name: "Trim PDF margins",
+    summary: "Cut white space from the edges.",
+    icon: Crop,
+    keywords: "margins cut borders crop",
+    accepts: ["pdf"],
+    load: () => import("./crop-pdf"),
   },
 ];
