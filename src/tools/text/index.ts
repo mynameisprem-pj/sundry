@@ -6,6 +6,7 @@ import {
   ChartBarDecreasing,
   Diff,
   FileText,
+  Keyboard,
   LetterText,
   ListX,
   NotebookPen,
@@ -140,5 +141,13 @@ export const textTools: ToolEntry[] = [
     keywords: "count keywords density repeated most common",
     accepts: ["text"],
     load: () => import("./word-frequency"),
+  },
+  {
+    slug: "typing-test",
+    name: "Typing test",
+    summary: "Measure your speed and accuracy.",
+    icon: Keyboard,
+    keywords: "wpm words per minute speed practice",
+    load: () => import("./typing-test"),
   },
 ];
