@@ -15,6 +15,7 @@ import {
   Hash,
   History,
   Link,
+  Link2,
   Palette,
   PanelsTopLeft,
   Regex,
@@ -223,5 +224,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "query string parameters split link inspect",
     accepts: ["url"],
     load: () => import("./url-parser"),
+  },
+  {
+    slug: "slug-generator",
+    name: "Slug generator",
+    summary: "Turn titles into tidy web addresses.",
+    icon: Link2,
+    keywords: "seo url friendly permalink",
+    accepts: ["text"],
+    load: () => import("./slug-generator"),
   },
 ];
