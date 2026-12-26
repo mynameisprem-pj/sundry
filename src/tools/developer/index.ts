@@ -205,4 +205,13 @@ export const developerTools: ToolEntry[] = [
     accepts: ["text"],
     load: () => import("./html-viewer"),
   },
+  {
+    slug: "html-entities",
+    name: "HTML escape",
+    summary: "Make text safe to show in HTML.",
+    icon: CodeXml,
+    keywords: "entities encode decode unescape amp",
+    accepts: ["text"],
+    load: () => import("./html-entities"),
+  },
 ];
