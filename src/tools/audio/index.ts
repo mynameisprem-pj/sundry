@@ -3,6 +3,7 @@ import {
   Combine,
   Gauge,
   Mic,
+  MicOff,
   MicVocal,
   RefreshCcw,
   Rewind,
@@ -101,5 +102,13 @@ export const audioTools: ToolEntry[] = [
     keywords: "backwards song",
     accepts: ["audio"],
     load: () => import("./reverse-audio"),
+  },
+  {
+    slug: "mic-test",
+    name: "Microphone test",
+    summary: "Check that your mic works before a call.",
+    icon: MicOff,
+    keywords: "microphone check headset meeting zoom sound",
+    load: () => import("./mic-test"),
   },
 ];
