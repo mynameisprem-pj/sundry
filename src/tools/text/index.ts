@@ -3,6 +3,7 @@ import {
   BookOpenCheck,
   BrushCleaning,
   CaseSensitive,
+  ChartBarDecreasing,
   Diff,
   FileText,
   LetterText,
@@ -130,5 +131,14 @@ export const textTools: ToolEntry[] = [
     keywords: "flesch grade reading level score plain english",
     accepts: ["text"],
     load: () => import("./readability-checker"),
+  },
+  {
+    slug: "word-frequency",
+    name: "Word frequency",
+    summary: "See which words you use most.",
+    icon: ChartBarDecreasing,
+    keywords: "count keywords density repeated most common",
+    accepts: ["text"],
+    load: () => import("./word-frequency"),
   },
 ];
