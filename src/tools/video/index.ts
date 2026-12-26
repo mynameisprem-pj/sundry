@@ -1,5 +1,6 @@
 import {
   Download,
+  FileMusic,
   Scissors,
   Shrink,
 } from "lucide-react";
@@ -33,5 +34,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "reduce size smaller mb whatsapp email",
     accepts: ["video"],
     load: () => import("./compress-video"),
+  },
+  {
+    slug: "video-to-mp3",
+    name: "Video to MP3",
+    summary: "Save only the sound from a video.",
+    icon: FileMusic,
+    keywords: "extract audio music convert mp4 song",
+    accepts: ["video"],
+    load: () => import("./video-to-mp3"),
   },
 ];
