@@ -2,6 +2,7 @@ import {
   Combine,
   FileDown,
   FileImage,
+  FileMinus,
   Images,
   LayoutGrid,
   PenLine,
@@ -72,5 +73,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "organize rearrange reorder sort move delete rotate pages",
     accepts: ["pdf"],
     load: () => import("./organise-pdf"),
+  },
+  {
+    slug: "extract-pdf-pages",
+    name: "Keep or delete PDF pages",
+    summary: "Pick pages by number.",
+    icon: FileMinus,
+    keywords: "extract remove pages select",
+    accepts: ["pdf"],
+    load: () => import("./extract-pdf-pages"),
   },
 ];
