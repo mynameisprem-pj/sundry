@@ -5,6 +5,7 @@ import {
   Calculator,
   CalendarPlus,
   CalendarRange,
+  ChartColumn,
   ChartNoAxesCombined,
   ClipboardCheck,
   Clock,
@@ -191,5 +192,13 @@ export const calculateTools: ToolEntry[] = [
     icon: GraduationCap,
     keywords: "cgpa sgpa college grade point average semester",
     load: () => import("./gpa-calculator"),
+  },
+  {
+    slug: "average-calculator",
+    name: "Average calculator",
+    summary: "Mean, median, mode and spread.",
+    icon: ChartColumn,
+    keywords: "mean median mode standard deviation statistics",
+    load: () => import("./average-calculator"),
   },
 ];
