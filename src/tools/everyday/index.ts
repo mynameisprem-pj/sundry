@@ -10,6 +10,7 @@ import {
   Globe,
   ListTodo,
   MessageCircle,
+  PencilRuler,
   QrCode,
   ReceiptText,
   ScanQrCode,
@@ -186,5 +187,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Barcode,
     keywords: "generator ean upc product label isbn",
     load: () => import("./barcode-generator"),
+  },
+  {
+    slug: "ruler",
+    name: "On-screen ruler",
+    summary: "Measure small things against your screen.",
+    icon: PencilRuler,
+    keywords: "measure cm mm inch length",
+    load: () => import("./ruler"),
   },
 ];
