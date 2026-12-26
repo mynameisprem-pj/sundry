@@ -1,6 +1,7 @@
 import {
   BrushCleaning,
   CaseSensitive,
+  Diff,
   LetterText,
   NotebookPen,
 } from "lucide-react";
@@ -42,5 +43,14 @@ export const textTools: ToolEntry[] = [
     keywords: "remove spaces line breaks formatting pdf copy plain strip emoji html tags",
     accepts: ["text"],
     load: () => import("./clean-up-text"),
+  },
+  {
+    slug: "compare-text",
+    name: "Compare text",
+    summary: "See what changed between two versions.",
+    icon: Diff,
+    keywords: "difference diff checker changes compare",
+    accepts: ["text"],
+    load: () => import("./compare-text"),
   },
 ];
