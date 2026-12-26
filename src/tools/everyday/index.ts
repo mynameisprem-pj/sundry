@@ -1,6 +1,7 @@
 import {
   QrCode,
   ScanQrCode,
+  Timer,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -22,5 +23,13 @@ export const everydayTools: ToolEntry[] = [
     keywords: "reader scan decode camera barcode",
     accepts: ["image"],
     load: () => import("./qr-code-scanner"),
+  },
+  {
+    slug: "timer",
+    name: "Timer",
+    summary: "Count down and hear a chime.",
+    icon: Timer,
+    keywords: "countdown alarm kitchen egg minutes clock",
+    load: () => import("./timer"),
   },
 ];
