@@ -1,5 +1,6 @@
 import {
   AudioWaveform,
+  CloudRain,
   Combine,
   Gauge,
   Guitar,
@@ -137,5 +138,13 @@ export const audioTools: ToolEntry[] = [
     icon: Radio,
     keywords: "frequency hz sine hearing speaker sound test",
     load: () => import("./tone-generator"),
+  },
+  {
+    slug: "background-noise",
+    name: "Background noise",
+    summary: "Rain, waves and white noise for focus or sleep.",
+    icon: CloudRain,
+    keywords: "white pink brown noise rain sleep focus study relax ambient",
+    load: () => import("./background-noise"),
   },
 ];
