@@ -3,6 +3,7 @@ import {
   FileDown,
   FileImage,
   Images,
+  PenLine,
   Split,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -52,5 +53,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "jpg png convert picture export pages",
     accepts: ["pdf"],
     load: () => import("./pdf-to-images"),
+  },
+  {
+    slug: "sign-pdf",
+    name: "Sign PDF",
+    summary: "Draw your signature and place it on a page.",
+    icon: PenLine,
+    keywords: "signature esign fill document contract",
+    accepts: ["pdf"],
+    load: () => import("./sign-pdf"),
   },
 ];
