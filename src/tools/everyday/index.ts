@@ -1,5 +1,6 @@
 import {
   CloudSun,
+  FerrisWheel,
   ListTodo,
   MessageCircle,
   QrCode,
@@ -78,5 +79,13 @@ export const everydayTools: ToolEntry[] = [
     icon: MessageCircle,
     keywords: "whatsapp direct chat click to chat unsaved number wa.me",
     load: () => import("./whatsapp-link"),
+  },
+  {
+    slug: "spin-the-wheel",
+    name: "Spin the wheel",
+    summary: "Let chance pick from your list.",
+    icon: FerrisWheel,
+    keywords: "random picker decide choice wheel names raffle",
+    load: () => import("./spin-the-wheel"),
   },
 ];
