@@ -10,6 +10,7 @@ import {
   QrCode,
   ReceiptText,
   ScanQrCode,
+  Shuffle,
   Timer,
   UsersRound,
   Watch,
@@ -141,5 +142,13 @@ export const everydayTools: ToolEntry[] = [
     icon: UsersRound,
     keywords: "random group generator pick names divide",
     load: () => import("./team-maker"),
+  },
+  {
+    slug: "random-number",
+    name: "Random number",
+    summary: "Pick one or many from any range.",
+    icon: Shuffle,
+    keywords: "generator lottery lucky draw pick rng",
+    load: () => import("./random-number"),
   },
 ];
