@@ -1,6 +1,7 @@
 import {
   ArrowRightLeft,
   Braces,
+  CalendarClock,
   Code,
   CodeXml,
   Database,
@@ -149,5 +150,13 @@ export const developerTools: ToolEntry[] = [
     keywords: "beautify query mysql postgres pretty",
     accepts: ["text"],
     load: () => import("./sql-formatter"),
+  },
+  {
+    slug: "cron-explainer",
+    name: "Cron explainer",
+    summary: "Read a schedule in plain words.",
+    icon: CalendarClock,
+    keywords: "crontab schedule job expression next run",
+    load: () => import("./cron-explainer"),
   },
 ];
