@@ -4,6 +4,7 @@ import {
   Diff,
   LetterText,
   NotebookPen,
+  Replace,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -52,5 +53,14 @@ export const textTools: ToolEntry[] = [
     keywords: "difference diff checker changes compare",
     accepts: ["text"],
     load: () => import("./compare-text"),
+  },
+  {
+    slug: "find-and-replace",
+    name: "Find and replace",
+    summary: "Swap words across a whole text.",
+    icon: Replace,
+    keywords: "search substitute change words regex",
+    accepts: ["text"],
+    load: () => import("./find-and-replace"),
   },
 ];
