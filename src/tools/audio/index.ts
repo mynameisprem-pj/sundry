@@ -2,6 +2,7 @@ import {
   AudioWaveform,
   Combine,
   Gauge,
+  Guitar,
   Mic,
   MicOff,
   MicVocal,
@@ -110,5 +111,13 @@ export const audioTools: ToolEntry[] = [
     icon: MicOff,
     keywords: "microphone check headset meeting zoom sound",
     load: () => import("./mic-test"),
+  },
+  {
+    slug: "instrument-tuner",
+    name: "Instrument tuner",
+    summary: "Tune a guitar, ukulele or violin.",
+    icon: Guitar,
+    keywords: "guitar ukulele violin bass pitch note tuning",
+    load: () => import("./instrument-tuner"),
   },
 ];
