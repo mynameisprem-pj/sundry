@@ -1,4 +1,5 @@
 import {
+  Camera,
   Combine,
   Download,
   FileMusic,
@@ -142,5 +143,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "backwards rewind",
     accepts: ["video"],
     load: () => import("./reverse-video"),
+  },
+  {
+    slug: "video-frame",
+    name: "Picture from video",
+    summary: "Save any frame as a photo.",
+    icon: Camera,
+    keywords: "screenshot frame grab still snapshot extract",
+    accepts: ["video"],
+    load: () => import("./video-frame"),
   },
 ];
