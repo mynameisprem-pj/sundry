@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  FileCog,
   FileJson,
   FileSpreadsheet,
   Fingerprint,
@@ -109,5 +110,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "convert parse excel",
     accepts: ["text", "csv"],
     load: () => import("./csv-to-json"),
+  },
+  {
+    slug: "yaml-and-json",
+    name: "YAML and JSON",
+    summary: "Convert between the two.",
+    icon: FileCog,
+    keywords: "yml convert config",
+    accepts: ["json", "text"],
+    load: () => import("./yaml-and-json"),
   },
 ];
