@@ -7,6 +7,7 @@ import {
   FileType,
   Images,
   LayoutGrid,
+  Lock,
   PenLine,
   RotateCw,
   Split,
@@ -112,5 +113,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "convert txt notes document make create",
     accepts: ["text"],
     load: () => import("./text-to-pdf"),
+  },
+  {
+    slug: "protect-pdf",
+    name: "Lock PDF with a password",
+    summary: "Encrypt a PDF so only you can open it.",
+    icon: Lock,
+    keywords: "protect encrypt secure password",
+    accepts: ["pdf"],
+    load: () => import("./protect-pdf"),
   },
 ];
