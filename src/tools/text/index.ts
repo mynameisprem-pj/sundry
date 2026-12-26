@@ -13,6 +13,7 @@ import {
   ListX,
   NotebookPen,
   Pilcrow,
+  Repeat,
   Replace,
   Smile,
   Sparkles,
@@ -178,5 +179,14 @@ export const textTools: ToolEntry[] = [
     keywords: "backwards mirror",
     accepts: ["text"],
     load: () => import("./reverse-text"),
+  },
+  {
+    slug: "repeat-text",
+    name: "Repeat text",
+    summary: "Copy a message many times over.",
+    icon: Repeat,
+    keywords: "duplicate multiply spam message times",
+    accepts: ["text"],
+    load: () => import("./repeat-text"),
   },
 ];
