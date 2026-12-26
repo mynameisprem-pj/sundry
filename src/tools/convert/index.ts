@@ -2,6 +2,7 @@ import {
   Banknote,
   Beaker,
   Binary,
+  Columns3,
   CookingPot,
   Footprints,
   Gauge,
@@ -138,5 +139,13 @@ export const convertTools: ToolEntry[] = [
     icon: Binary,
     keywords: "binary decimal hexadecimal octal hex radix",
     load: () => import("./number-base-converter"),
+  },
+  {
+    slug: "roman-numeral-converter",
+    name: "Roman numerals",
+    summary: "Convert either way.",
+    icon: Columns3,
+    keywords: "roman numbers numeral xiv mmxxvi",
+    load: () => import("./roman-numeral-converter"),
   },
 ];
