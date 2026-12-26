@@ -9,6 +9,7 @@ import {
   ChartNoAxesCombined,
   ClipboardCheck,
   Clock,
+  Divide,
   Flame,
   Goal,
   GraduationCap,
@@ -200,5 +201,13 @@ export const calculateTools: ToolEntry[] = [
     icon: ChartColumn,
     keywords: "mean median mode standard deviation statistics",
     load: () => import("./average-calculator"),
+  },
+  {
+    slug: "fraction-calculator",
+    name: "Fraction calculator",
+    summary: "Add, subtract, multiply and divide fractions.",
+    icon: Divide,
+    keywords: "fractions math mixed number simplify decimal",
+    load: () => import("./fraction-calculator"),
   },
 ];
