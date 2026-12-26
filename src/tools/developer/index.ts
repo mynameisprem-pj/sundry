@@ -3,6 +3,7 @@ import {
   Braces,
   Code,
   Fingerprint,
+  Hash,
   Link,
   Regex,
   Ticket,
@@ -70,5 +71,14 @@ export const developerTools: ToolEntry[] = [
     icon: Fingerprint,
     keywords: "guid random id v4 v7 unique",
     load: () => import("./uuid-generator"),
+  },
+  {
+    slug: "hash-generator",
+    name: "Hash generator",
+    summary: "MD5, SHA-1, SHA-256 and SHA-512.",
+    icon: Hash,
+    keywords: "md5 sha1 sha256 sha512 checksum digest",
+    accepts: ["text"],
+    load: () => import("./hash-generator"),
   },
 ];
