@@ -7,6 +7,7 @@ import {
   Crop,
   Eraser,
   EyeOff,
+  FileCode,
   Frame,
   Gauge,
   Grid3x3,
@@ -278,5 +279,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "ico icon website apple touch logo png",
     accepts: ["image"],
     load: () => import("./favicon-generator"),
+  },
+  {
+    slug: "image-to-base64",
+    name: "Image to Base64",
+    summary: "Get a data URL for HTML or CSS.",
+    icon: FileCode,
+    keywords: "encode data uri embed inline picture",
+    accepts: ["image"],
+    load: () => import("./image-to-base64"),
   },
 ];
