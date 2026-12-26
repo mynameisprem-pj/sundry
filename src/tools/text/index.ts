@@ -8,6 +8,7 @@ import {
   Ellipsis,
   FileText,
   FlipHorizontal,
+  KeyRound,
   Keyboard,
   LetterText,
   ListPlus,
@@ -207,5 +208,14 @@ export const textTools: ToolEntry[] = [
     keywords: "translator dots dashes sos decode",
     accepts: ["text"],
     load: () => import("./morse-code"),
+  },
+  {
+    slug: "secret-codes",
+    name: "Secret codes",
+    summary: "Caesar, ROT13 and mirror alphabets.",
+    icon: KeyRound,
+    keywords: "cipher caesar rot13 atbash decode encode puzzle",
+    accepts: ["text"],
+    load: () => import("./secret-codes"),
   },
 ];
