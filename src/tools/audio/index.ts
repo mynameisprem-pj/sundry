@@ -9,6 +9,7 @@ import {
   RefreshCcw,
   Rewind,
   Scissors,
+  Timer,
   Volume1,
   Volume2,
 } from "lucide-react";
@@ -119,5 +120,13 @@ export const audioTools: ToolEntry[] = [
     icon: Guitar,
     keywords: "guitar ukulele violin bass pitch note tuning",
     load: () => import("./instrument-tuner"),
+  },
+  {
+    slug: "metronome",
+    name: "Metronome",
+    summary: "Keep time, or tap to find a song's tempo.",
+    icon: Timer,
+    keywords: "bpm beat tempo music practice tap",
+    load: () => import("./metronome"),
   },
 ];
