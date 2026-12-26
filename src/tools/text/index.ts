@@ -7,6 +7,7 @@ import {
   ListX,
   NotebookPen,
   Replace,
+  TextSearch,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -82,5 +83,14 @@ export const textTools: ToolEntry[] = [
     keywords: "alphabetical alphabetize order list random shuffle",
     accepts: ["text"],
     load: () => import("./sort-lines"),
+  },
+  {
+    slug: "extract-from-text",
+    name: "Pull out emails, links and numbers",
+    summary: "Collect every match from a long text.",
+    icon: TextSearch,
+    keywords: "extract email url phone number hashtag find scrape",
+    accepts: ["text"],
+    load: () => import("./extract-from-text"),
   },
 ];
