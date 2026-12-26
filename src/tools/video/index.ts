@@ -8,6 +8,7 @@ import {
   RefreshCcw,
   Scissors,
   Shrink,
+  VolumeX,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -92,5 +93,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "crop aspect ratio instagram shorts vertical square 9:16",
     accepts: ["video"],
     load: () => import("./resize-video"),
+  },
+  {
+    slug: "mute-video",
+    name: "Mute video",
+    summary: "Remove the sound without losing quality.",
+    icon: VolumeX,
+    keywords: "remove audio silent sound",
+    accepts: ["video"],
+    load: () => import("./mute-video"),
   },
 ];
