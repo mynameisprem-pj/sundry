@@ -1,6 +1,7 @@
 import {
   FolderArchive,
   FolderOpen,
+  Sheet,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -22,5 +23,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "extract open archive rar unpack",
     accepts: ["zip"],
     load: () => import("./unzip-files"),
+  },
+  {
+    slug: "excel-viewer",
+    name: "Excel viewer",
+    summary: "Open, sort and filter a spreadsheet.",
+    icon: Sheet,
+    keywords: "xlsx spreadsheet open view read sheet",
+    accepts: ["xlsx"],
+    load: () => import("./excel-viewer"),
   },
 ];
