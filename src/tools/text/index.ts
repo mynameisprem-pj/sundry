@@ -12,6 +12,7 @@ import {
   ListPlus,
   ListX,
   NotebookPen,
+  Phone,
   Pilcrow,
   Repeat,
   Replace,
@@ -188,5 +189,13 @@ export const textTools: ToolEntry[] = [
     keywords: "duplicate multiply spam message times",
     accepts: ["text"],
     load: () => import("./repeat-text"),
+  },
+  {
+    slug: "spell-out-text",
+    name: "Spell it on the phone",
+    summary: "Turn a code or name into Alfa, Bravo, Charlie.",
+    icon: Phone,
+    keywords: "nato phonetic alphabet alpha bravo call",
+    load: () => import("./spell-out-text"),
   },
 ];
