@@ -4,6 +4,7 @@ import {
   CalendarClock,
   Code,
   CodeXml,
+  Contrast,
   Database,
   FileCog,
   FileJson,
@@ -167,5 +168,13 @@ export const developerTools: ToolEntry[] = [
     icon: Palette,
     keywords: "color picker hex rgb hsl cmyk code",
     load: () => import("./colour-converter"),
+  },
+  {
+    slug: "colour-contrast",
+    name: "Colour contrast",
+    summary: "Check that text is easy to read.",
+    icon: Contrast,
+    keywords: "color accessibility wcag ratio checker a11y",
+    load: () => import("./colour-contrast"),
   },
 ];
