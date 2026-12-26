@@ -4,6 +4,7 @@ import {
   ListTodo,
   MessageCircle,
   QrCode,
+  ReceiptText,
   ScanQrCode,
   Timer,
   Watch,
@@ -87,5 +88,13 @@ export const everydayTools: ToolEntry[] = [
     icon: FerrisWheel,
     keywords: "random picker decide choice wheel names raffle",
     load: () => import("./spin-the-wheel"),
+  },
+  {
+    slug: "invoice-maker",
+    name: "Invoice maker",
+    summary: "Make an invoice, receipt or quote to print.",
+    icon: ReceiptText,
+    keywords: "bill receipt quotation estimate business pdf generator",
+    load: () => import("./invoice-maker"),
   },
 ];
