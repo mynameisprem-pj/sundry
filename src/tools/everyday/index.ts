@@ -12,6 +12,7 @@ import {
   Lightbulb,
   ListTodo,
   MessageCircle,
+  MousePointerClick,
   PencilRuler,
   QrCode,
   ReceiptText,
@@ -223,5 +224,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Keyboard,
     keywords: "key test check laptop broken",
     load: () => import("./keyboard-tester"),
+  },
+  {
+    slug: "reaction-test",
+    name: "Reaction test",
+    summary: "See how fast you respond.",
+    icon: MousePointerClick,
+    keywords: "speed reflex game time",
+    load: () => import("./reaction-test"),
   },
 ];
