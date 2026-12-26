@@ -20,6 +20,7 @@ import {
   Regex,
   SquareStack,
   Ticket,
+  Unlink,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -213,5 +214,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "entities encode decode unescape amp",
     accepts: ["text"],
     load: () => import("./html-entities"),
+  },
+  {
+    slug: "url-parser",
+    name: "URL parser",
+    summary: "Take a link apart.",
+    icon: Unlink,
+    keywords: "query string parameters split link inspect",
+    accepts: ["url"],
+    load: () => import("./url-parser"),
   },
 ];
