@@ -1,4 +1,5 @@
 import {
+  BrushCleaning,
   CaseSensitive,
   LetterText,
   NotebookPen,
@@ -32,5 +33,14 @@ export const textTools: ToolEntry[] = [
     keywords: "notes write memo editor online scratchpad",
     accepts: ["text"],
     load: () => import("./notepad"),
+  },
+  {
+    slug: "clean-up-text",
+    name: "Clean up text",
+    summary: "Fix extra spaces, broken lines and odd symbols.",
+    icon: BrushCleaning,
+    keywords: "remove spaces line breaks formatting pdf copy plain strip emoji html tags",
+    accepts: ["text"],
+    load: () => import("./clean-up-text"),
   },
 ];
