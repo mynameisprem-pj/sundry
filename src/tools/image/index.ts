@@ -12,6 +12,7 @@ import {
   Shrink,
   SlidersHorizontal,
   Smartphone,
+  Stamp,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -132,5 +133,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "blur pixelate censor redact face picture photo black out",
     accepts: ["image"],
     load: () => import("./blur-image-area"),
+  },
+  {
+    slug: "watermark-image",
+    name: "Watermark image",
+    summary: "Put your name over a picture.",
+    icon: Stamp,
+    keywords: "photo picture copyright logo text protect",
+    accepts: ["image"],
+    load: () => import("./watermark-image"),
   },
 ];
