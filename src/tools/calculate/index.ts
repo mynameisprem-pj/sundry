@@ -1,6 +1,7 @@
 import {
   Cake,
   Calculator,
+  CalendarPlus,
   CalendarRange,
   Landmark,
   Percent,
@@ -74,5 +75,13 @@ export const calculateTools: ToolEntry[] = [
     icon: CalendarRange,
     keywords: "date difference duration count workdays business",
     load: () => import("./days-between-dates"),
+  },
+  {
+    slug: "add-days-to-date",
+    name: "Add days to a date",
+    summary: "Find a date before or after another.",
+    icon: CalendarPlus,
+    keywords: "date calculator subtract weeks months deadline notice period working",
+    load: () => import("./add-days-to-date"),
   },
 ];
