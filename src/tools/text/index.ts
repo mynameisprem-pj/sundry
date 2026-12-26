@@ -7,6 +7,7 @@ import {
   ListX,
   NotebookPen,
   Replace,
+  Smile,
   TextSearch,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -92,5 +93,13 @@ export const textTools: ToolEntry[] = [
     keywords: "extract email url phone number hashtag find scrape",
     accepts: ["text"],
     load: () => import("./extract-from-text"),
+  },
+  {
+    slug: "emoji-finder",
+    name: "Emoji and symbols",
+    summary: "Search, click, copied.",
+    icon: Smile,
+    keywords: "emoji symbol special character copy paste arrow rupee heart",
+    load: () => import("./emoji-finder"),
   },
 ];
