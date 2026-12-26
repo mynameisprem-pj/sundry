@@ -7,6 +7,7 @@ import {
   FileMinus,
   FilePlus,
   FileType,
+  Grid2x2,
   Images,
   LayoutGrid,
   ListOrdered,
@@ -172,5 +173,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "grayscale greyscale print ink colour",
     accepts: ["pdf"],
     load: () => import("./grayscale-pdf"),
+  },
+  {
+    slug: "pdf-pages-per-sheet",
+    name: "Several pages per sheet",
+    summary: "Fit 2, 4 or more pages on one side.",
+    icon: Grid2x2,
+    keywords: "n-up print booklet handout save paper 2 in 1",
+    accepts: ["pdf"],
+    load: () => import("./pdf-pages-per-sheet"),
   },
 ];
