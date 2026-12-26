@@ -4,6 +4,7 @@ import {
   FileMusic,
   ImagePlay,
   MonitorPlay,
+  Proportions,
   RefreshCcw,
   Scissors,
   Shrink,
@@ -82,5 +83,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "merge combine append clips together",
     accepts: ["video"],
     load: () => import("./merge-videos"),
+  },
+  {
+    slug: "resize-video",
+    name: "Resize video for social media",
+    summary: "Fit a video to Reels, stories, posts or YouTube.",
+    icon: Proportions,
+    keywords: "crop aspect ratio instagram shorts vertical square 9:16",
+    accepts: ["video"],
+    load: () => import("./resize-video"),
   },
 ];
