@@ -1,4 +1,5 @@
 import {
+  CloudSun,
   ListTodo,
   QrCode,
   ScanQrCode,
@@ -59,5 +60,14 @@ export const everydayTools: ToolEntry[] = [
     keywords: "broadband network mbps ping bandwidth connection",
     network: "Sends and receives test data with Cloudflare's speed service.",
     load: () => import("./internet-speed-test"),
+  },
+  {
+    slug: "weather",
+    name: "Weather",
+    summary: "Today and the week ahead for any city.",
+    icon: CloudSun,
+    keywords: "forecast temperature rain city",
+    network: "Your city, or a rough location, goes to Open-Meteo to get the forecast.",
+    load: () => import("./weather"),
   },
 ];
