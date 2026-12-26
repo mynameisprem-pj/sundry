@@ -1,5 +1,6 @@
 import {
   Calculator,
+  Landmark,
   Percent,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -20,5 +21,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Percent,
     keywords: "percent increase decrease change of",
     load: () => import("./percentage-calculator"),
+  },
+  {
+    slug: "emi-calculator",
+    name: "Loan and EMI calculator",
+    summary: "Monthly payment, interest and a yearly plan.",
+    icon: Landmark,
+    keywords: "home car personal loan mortgage interest payment amortization emi",
+    load: () => import("./emi-calculator"),
   },
 ];
