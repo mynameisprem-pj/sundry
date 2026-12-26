@@ -4,6 +4,7 @@ import {
   FileMusic,
   ImagePlay,
   MonitorPlay,
+  Music,
   Proportions,
   RefreshCcw,
   Scissors,
@@ -102,5 +103,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "remove audio silent sound",
     accepts: ["video"],
     load: () => import("./mute-video"),
+  },
+  {
+    slug: "replace-video-sound",
+    name: "Add music to video",
+    summary: "Swap the sound or mix in a song.",
+    icon: Music,
+    keywords: "audio add replace background song voice",
+    accepts: ["video"],
+    load: () => import("./replace-video-sound"),
   },
 ];
