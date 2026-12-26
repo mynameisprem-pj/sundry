@@ -1,6 +1,7 @@
 import {
   Banknote,
   Beaker,
+  Gauge,
   Globe,
   LandPlot,
   Ruler,
@@ -66,5 +67,13 @@ export const convertTools: ToolEntry[] = [
     icon: Globe,
     keywords: "meeting planner world time est ist gmt utc pst",
     load: () => import("./time-zone-converter"),
+  },
+  {
+    slug: "speed-converter",
+    name: "Speed converter",
+    summary: "Km/h, mph, knots and more.",
+    icon: Gauge,
+    keywords: "kmh mph knots velocity",
+    load: () => import("./speed-converter"),
   },
 ];
