@@ -14,6 +14,7 @@ import {
   Tag,
   TrendingUp,
   Users,
+  Wallet,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -137,5 +138,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Goal,
     keywords: "save money monthly target budget",
     load: () => import("./savings-goal-calculator"),
+  },
+  {
+    slug: "salary-calculator",
+    name: "Salary converter",
+    summary: "Compare hourly, monthly and yearly pay.",
+    icon: Wallet,
+    keywords: "hourly wage monthly annual pay income ctc",
+    load: () => import("./salary-calculator"),
   },
 ];
