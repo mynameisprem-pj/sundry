@@ -1,5 +1,6 @@
 import {
   AppWindow,
+  AppWindowMac,
   CircleUser,
   ClipboardPaste,
   Columns2,
@@ -268,5 +269,14 @@ export const imageTools: ToolEntry[] = [
     icon: Minimize2,
     keywords: "optimize minify svgo vector clean compress code",
     load: () => import("./shrink-svg"),
+  },
+  {
+    slug: "favicon-generator",
+    name: "Favicon generator",
+    summary: "Make every website icon from one logo.",
+    icon: AppWindowMac,
+    keywords: "ico icon website apple touch logo png",
+    accepts: ["image"],
+    load: () => import("./favicon-generator"),
   },
 ];
