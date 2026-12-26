@@ -20,6 +20,7 @@ import {
   PanelsTopLeft,
   Regex,
   SquareStack,
+  Tags,
   Ticket,
   Unlink,
 } from "lucide-react";
@@ -233,5 +234,13 @@ export const developerTools: ToolEntry[] = [
     keywords: "seo url friendly permalink",
     accepts: ["text"],
     load: () => import("./slug-generator"),
+  },
+  {
+    slug: "meta-tag-generator",
+    name: "Meta tag generator",
+    summary: "Tags for search results and link previews.",
+    icon: Tags,
+    keywords: "seo open graph og twitter card title description",
+    load: () => import("./meta-tag-generator"),
   },
 ];
