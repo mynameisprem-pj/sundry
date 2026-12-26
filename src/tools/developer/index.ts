@@ -17,6 +17,7 @@ import {
   Link,
   Palette,
   Regex,
+  SquareStack,
   Ticket,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -185,5 +186,13 @@ export const developerTools: ToolEntry[] = [
     icon: Blend,
     keywords: "background generator linear radial conic color",
     load: () => import("./css-gradient"),
+  },
+  {
+    slug: "css-shadow",
+    name: "CSS shadow maker",
+    summary: "Shape a box shadow by eye.",
+    icon: SquareStack,
+    keywords: "box-shadow generator border radius",
+    load: () => import("./css-shadow"),
   },
 ];
