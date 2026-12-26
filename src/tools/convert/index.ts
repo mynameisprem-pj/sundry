@@ -12,6 +12,7 @@ import {
   Hourglass,
   LandPlot,
   Microwave,
+  Plug,
   Ruler,
   SpellCheck,
   Thermometer,
@@ -165,5 +166,13 @@ export const convertTools: ToolEntry[] = [
     icon: Zap,
     keywords: "calorie joule kwh kcal btu",
     load: () => import("./energy-converter"),
+  },
+  {
+    slug: "power-converter",
+    name: "Power converter",
+    summary: "Watts, horsepower and tons of cooling.",
+    icon: Plug,
+    keywords: "watt horsepower kw hp bhp ac ton",
+    load: () => import("./power-converter"),
   },
 ];
