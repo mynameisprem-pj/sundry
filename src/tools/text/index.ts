@@ -8,6 +8,7 @@ import {
   NotebookPen,
   Replace,
   Smile,
+  Sparkles,
   TextSearch,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -101,5 +102,13 @@ export const textTools: ToolEntry[] = [
     icon: Smile,
     keywords: "emoji symbol special character copy paste arrow rupee heart",
     load: () => import("./emoji-finder"),
+  },
+  {
+    slug: "fancy-text",
+    name: "Fancy text",
+    summary: "Bold, script and bubble letters for bios.",
+    icon: Sparkles,
+    keywords: "font generator stylish instagram bio unicode bold italic cursive upside down",
+    load: () => import("./fancy-text"),
   },
 ];
