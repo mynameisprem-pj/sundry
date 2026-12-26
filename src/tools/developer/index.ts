@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  Link,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -32,5 +33,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "encoder decoder",
     accepts: ["text"],
     load: () => import("./base64-text"),
+  },
+  {
+    slug: "url-encoder",
+    name: "URL encode and decode",
+    summary: "Make text safe for a web address.",
+    icon: Link,
+    keywords: "percent escape encoder decoder uri query",
+    accepts: ["text", "url"],
+    load: () => import("./url-encoder"),
   },
 ];
