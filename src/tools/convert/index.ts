@@ -17,6 +17,7 @@ import {
   Ruler,
   SpellCheck,
   Thermometer,
+  TriangleRight,
   Weight,
   Zap,
 } from "lucide-react";
@@ -183,5 +184,13 @@ export const convertTools: ToolEntry[] = [
     icon: Magnet,
     keywords: "newton kgf lbf physics",
     load: () => import("./force-converter"),
+  },
+  {
+    slug: "angle-converter",
+    name: "Angle converter",
+    summary: "Degrees, radians and more.",
+    icon: TriangleRight,
+    keywords: "degree radian gradian turn",
+    load: () => import("./angle-converter"),
   },
 ];
