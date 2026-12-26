@@ -3,6 +3,7 @@ import {
   FileDown,
   FileImage,
   Images,
+  LayoutGrid,
   PenLine,
   Split,
 } from "lucide-react";
@@ -62,5 +63,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "signature esign fill document contract",
     accepts: ["pdf"],
     load: () => import("./sign-pdf"),
+  },
+  {
+    slug: "organise-pdf",
+    name: "Organise PDF pages",
+    summary: "Reorder, turn and delete pages by sight.",
+    icon: LayoutGrid,
+    keywords: "organize rearrange reorder sort move delete rotate pages",
+    accepts: ["pdf"],
+    load: () => import("./organise-pdf"),
   },
 ];
