@@ -2,6 +2,7 @@ import {
   Combine,
   FileDown,
   FileImage,
+  Images,
   Split,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -42,5 +43,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "jpg png photo picture convert scan document",
     accepts: ["image"],
     load: () => import("./images-to-pdf"),
+  },
+  {
+    slug: "pdf-to-images",
+    name: "PDF to images",
+    summary: "Save each page as a JPG or PNG.",
+    icon: Images,
+    keywords: "jpg png convert picture export pages",
+    accepts: ["pdf"],
+    load: () => import("./pdf-to-images"),
   },
 ];
