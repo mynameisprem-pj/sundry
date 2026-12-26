@@ -13,6 +13,7 @@ import {
   PenLine,
   RotateCw,
   Split,
+  Stamp,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -142,5 +143,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "page numbers footer header",
     accepts: ["pdf"],
     load: () => import("./number-pdf-pages"),
+  },
+  {
+    slug: "watermark-pdf",
+    name: "Watermark PDF",
+    summary: "Stamp text across every page.",
+    icon: Stamp,
+    keywords: "confidential draft copyright text",
+    accepts: ["pdf"],
+    load: () => import("./watermark-pdf"),
   },
 ];
