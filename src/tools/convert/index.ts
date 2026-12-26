@@ -2,6 +2,7 @@ import {
   Banknote,
   Beaker,
   Binary,
+  CircleGauge,
   Columns3,
   CookingPot,
   Footprints,
@@ -147,5 +148,13 @@ export const convertTools: ToolEntry[] = [
     icon: Columns3,
     keywords: "roman numbers numeral xiv mmxxvi",
     load: () => import("./roman-numeral-converter"),
+  },
+  {
+    slug: "pressure-converter",
+    name: "Pressure converter",
+    summary: "Bar, PSI, atmospheres and more.",
+    icon: CircleGauge,
+    keywords: "tyre tire psi bar pascal atm",
+    load: () => import("./pressure-converter"),
   },
 ];
