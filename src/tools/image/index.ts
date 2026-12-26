@@ -5,6 +5,7 @@ import {
   Gauge,
   IdCard,
   RefreshCcw,
+  RotateCw,
   Scaling,
   ScanText,
   Shrink,
@@ -102,5 +103,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "visa id picture 35x45 2x2 print stamp size",
     accepts: ["image"],
     load: () => import("./passport-photo"),
+  },
+  {
+    slug: "rotate-image",
+    name: "Rotate and flip image",
+    summary: "Turn, straighten or mirror a picture.",
+    icon: RotateCw,
+    keywords: "photo picture mirror straighten tilt turn",
+    accepts: ["image"],
+    load: () => import("./rotate-image"),
   },
 ];
