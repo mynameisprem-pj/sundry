@@ -10,6 +10,7 @@ import {
   ReceiptIndianRupee,
   Scale,
   Tag,
+  TrendingUp,
   Users,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -110,5 +111,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Baby,
     keywords: "pregnancy baby weeks trimester",
     load: () => import("./due-date-calculator"),
+  },
+  {
+    slug: "sip-calculator",
+    name: "SIP calculator",
+    summary: "See how monthly investing could grow.",
+    icon: TrendingUp,
+    keywords: "mutual fund investment monthly returns wealth step up",
+    load: () => import("./sip-calculator"),
   },
 ];
