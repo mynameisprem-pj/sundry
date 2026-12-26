@@ -3,6 +3,7 @@ import {
   FileDown,
   FileImage,
   FileMinus,
+  FilePlus,
   FileType,
   Images,
   LayoutGrid,
@@ -102,5 +103,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "extract ocr word convert read copy",
     accepts: ["pdf"],
     load: () => import("./pdf-to-text"),
+  },
+  {
+    slug: "text-to-pdf",
+    name: "Text to PDF",
+    summary: "Turn plain writing into a clean PDF.",
+    icon: FilePlus,
+    keywords: "convert txt notes document make create",
+    accepts: ["text"],
+    load: () => import("./text-to-pdf"),
   },
 ];
