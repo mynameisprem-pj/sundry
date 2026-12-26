@@ -1,5 +1,6 @@
 import {
   FileCode,
+  FileInput,
   FilePen,
   FileSpreadsheet,
   FileText,
@@ -92,5 +93,13 @@ export const filesTools: ToolEntry[] = [
     keywords: "encode data url",
     accepts: ["any"],
     load: () => import("./file-to-base64"),
+  },
+  {
+    slug: "base64-to-file",
+    name: "Base64 to file",
+    summary: "Turn Base64 text back into a file.",
+    icon: FileInput,
+    keywords: "decode data url pdf download",
+    load: () => import("./base64-to-file"),
   },
 ];
