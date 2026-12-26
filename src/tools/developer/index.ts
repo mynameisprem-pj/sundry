@@ -1,4 +1,5 @@
 import {
+  ArrowRightLeft,
   Braces,
   Code,
 } from "lucide-react";
@@ -22,5 +23,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "beautify prettier javascript typescript html css scss markdown",
     accepts: ["text"],
     load: () => import("./code-formatter"),
+  },
+  {
+    slug: "base64-text",
+    name: "Base64 encode and decode",
+    summary: "Turn text into Base64 and back.",
+    icon: ArrowRightLeft,
+    keywords: "encoder decoder",
+    accepts: ["text"],
+    load: () => import("./base64-text"),
   },
 ];
