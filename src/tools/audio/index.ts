@@ -1,4 +1,5 @@
 import {
+  Mic,
   RefreshCcw,
   Scissors,
 } from "lucide-react";
@@ -22,5 +23,13 @@ export const audioTools: ToolEntry[] = [
     keywords: "format change mp3 wav m4a ogg flac music song",
     accepts: ["audio"],
     load: () => import("./convert-audio"),
+  },
+  {
+    slug: "voice-recorder",
+    name: "Voice recorder",
+    summary: "Record your voice and save it.",
+    icon: Mic,
+    keywords: "sound audio memo record microphone",
+    load: () => import("./voice-recorder"),
   },
 ];
