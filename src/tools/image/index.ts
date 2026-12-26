@@ -13,6 +13,7 @@ import {
   Gamepad2,
   Gauge,
   Grid3x3,
+  Hash,
   IdCard,
   ImagePlus,
   Info,
@@ -316,5 +317,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "pixelate 8 bit retro photo",
     accepts: ["image"],
     load: () => import("./pixelate-image"),
+  },
+  {
+    slug: "image-to-ascii",
+    name: "Image to text art",
+    summary: "Redraw a picture with letters.",
+    icon: Hash,
+    keywords: "ascii art characters photo picture",
+    accepts: ["image"],
+    load: () => import("./image-to-ascii"),
   },
 ];
