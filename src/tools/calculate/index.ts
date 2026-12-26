@@ -23,6 +23,7 @@ import {
   PlugZap,
   ReceiptIndianRupee,
   Scale,
+  ShoppingCart,
   SquareFunction,
   Tag,
   TrendingUp,
@@ -263,5 +264,13 @@ export const calculateTools: ToolEntry[] = [
     icon: PlugZap,
     keywords: "power bill kwh units appliance ac watt energy",
     load: () => import("./electricity-cost-calculator"),
+  },
+  {
+    slug: "unit-price-comparison",
+    name: "Better value",
+    summary: "Compare two pack sizes.",
+    icon: ShoppingCart,
+    keywords: "unit price compare grocery cheaper shopping",
+    load: () => import("./unit-price-comparison"),
   },
 ];
