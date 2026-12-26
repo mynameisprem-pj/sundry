@@ -1,5 +1,6 @@
 import {
   ArrowRightLeft,
+  Binary,
   Blend,
   Braces,
   CalendarClock,
@@ -242,5 +243,14 @@ export const developerTools: ToolEntry[] = [
     icon: Tags,
     keywords: "seo open graph og twitter card title description",
     load: () => import("./meta-tag-generator"),
+  },
+  {
+    slug: "text-to-binary",
+    name: "Text to binary",
+    summary: "Binary, hex and decimal bytes.",
+    icon: Binary,
+    keywords: "ascii hex decode encode bytes translator",
+    accepts: ["text"],
+    load: () => import("./text-to-binary"),
   },
 ];
