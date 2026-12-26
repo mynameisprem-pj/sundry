@@ -1,6 +1,7 @@
 import {
   Crop,
   Gauge,
+  RefreshCcw,
   Scaling,
   Shrink,
 } from "lucide-react";
@@ -42,5 +43,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo reduce size exact 20kb 50kb 100kb form exam upload limit signature",
     accepts: ["image"],
     load: () => import("./image-to-kb"),
+  },
+  {
+    slug: "convert-image",
+    name: "Convert image",
+    summary: "Switch between JPG, PNG and WebP.",
+    icon: RefreshCcw,
+    keywords: "photo picture format jpg jpeg png webp change bmp gif avif",
+    accepts: ["image"],
+    load: () => import("./convert-image"),
   },
 ];
