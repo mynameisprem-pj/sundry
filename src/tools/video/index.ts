@@ -14,6 +14,7 @@ import {
   RotateCw,
   Scissors,
   Shrink,
+  SwitchCamera,
   VolumeX,
   Webcam,
 } from "lucide-react";
@@ -171,5 +172,13 @@ export const videoTools: ToolEntry[] = [
     icon: Webcam,
     keywords: "camera video selfie record",
     load: () => import("./webcam-recorder"),
+  },
+  {
+    slug: "webcam-photo",
+    name: "Webcam photo",
+    summary: "Take a picture with your camera.",
+    icon: SwitchCamera,
+    keywords: "camera selfie snapshot picture",
+    load: () => import("./webcam-photo"),
   },
 ];
