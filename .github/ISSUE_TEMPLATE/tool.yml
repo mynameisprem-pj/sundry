@@ -1,0 +1,14 @@
+name: Suggest a tool
+description: Something you had to leave Sundry to do
+labels: [new tool]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What did you need to do?
+    validations:
+      required: true
+  - type: input
+    id: words
+    attributes:
+      label: What would you type to search for it?
