@@ -10,6 +10,7 @@ import {
   LetterText,
   ListX,
   NotebookPen,
+  Pilcrow,
   Replace,
   Smile,
   Sparkles,
@@ -149,5 +150,13 @@ export const textTools: ToolEntry[] = [
     icon: Keyboard,
     keywords: "wpm words per minute speed practice",
     load: () => import("./typing-test"),
+  },
+  {
+    slug: "lorem-ipsum",
+    name: "Lorem ipsum",
+    summary: "Placeholder text for designs.",
+    icon: Pilcrow,
+    keywords: "dummy filler sample text generator",
+    load: () => import("./lorem-ipsum"),
   },
 ];
