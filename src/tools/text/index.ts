@@ -1,4 +1,5 @@
 import {
+  ArrowDownAZ,
   BrushCleaning,
   CaseSensitive,
   Diff,
@@ -72,5 +73,14 @@ export const textTools: ToolEntry[] = [
     keywords: "unique dedupe repeated list",
     accepts: ["text"],
     load: () => import("./remove-duplicate-lines"),
+  },
+  {
+    slug: "sort-lines",
+    name: "Sort lines",
+    summary: "Put a list in order, or shuffle it.",
+    icon: ArrowDownAZ,
+    keywords: "alphabetical alphabetize order list random shuffle",
+    accepts: ["text"],
+    load: () => import("./sort-lines"),
   },
 ];
