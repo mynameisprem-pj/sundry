@@ -1,5 +1,6 @@
 import {
   Banknote,
+  LandPlot,
   Ruler,
   Thermometer,
   Weight,
@@ -39,5 +40,13 @@ export const convertTools: ToolEntry[] = [
     icon: Thermometer,
     keywords: "celsius fahrenheit kelvin fever heat",
     load: () => import("./temperature-converter"),
+  },
+  {
+    slug: "area-converter",
+    name: "Area converter",
+    summary: "Square feet, acres, hectares and gaj.",
+    icon: LandPlot,
+    keywords: "land plot square feet metre acre hectare gaj sqft",
+    load: () => import("./area-converter"),
   },
 ];
