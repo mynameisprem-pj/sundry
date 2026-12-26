@@ -6,6 +6,7 @@ import {
   CalendarPlus,
   CalendarRange,
   ChartNoAxesCombined,
+  ClipboardCheck,
   Clock,
   Flame,
   Goal,
@@ -173,5 +174,13 @@ export const calculateTools: ToolEntry[] = [
     icon: ChartNoAxesCombined,
     keywords: "markup business selling price cost profit loss",
     load: () => import("./profit-margin-calculator"),
+  },
+  {
+    slug: "marks-percentage-calculator",
+    name: "Marks percentage",
+    summary: "Turn exam marks into one percentage.",
+    icon: ClipboardCheck,
+    keywords: "exam result score school grade total subjects",
+    load: () => import("./marks-percentage-calculator"),
   },
 ];
