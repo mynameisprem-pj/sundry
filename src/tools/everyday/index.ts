@@ -8,6 +8,7 @@ import {
   Dices,
   FerrisWheel,
   Globe,
+  Keyboard,
   Lightbulb,
   ListTodo,
   MessageCircle,
@@ -214,5 +215,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Lightbulb,
     keywords: "flashlight white screen dead pixel test monitor lamp torch",
     load: () => import("./screen-light"),
+  },
+  {
+    slug: "keyboard-tester",
+    name: "Keyboard tester",
+    summary: "Find keys that do not work.",
+    icon: Keyboard,
+    keywords: "key test check laptop broken",
+    load: () => import("./keyboard-tester"),
   },
 ];
