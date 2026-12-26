@@ -1,6 +1,7 @@
 import {
   Banknote,
   Beaker,
+  Binary,
   CookingPot,
   Footprints,
   Gauge,
@@ -129,5 +130,13 @@ export const convertTools: ToolEntry[] = [
     icon: Footprints,
     keywords: "shoes size chart us uk eu india cm",
     load: () => import("./shoe-size-converter"),
+  },
+  {
+    slug: "number-base-converter",
+    name: "Number base converter",
+    summary: "Binary, decimal, hex and octal.",
+    icon: Binary,
+    keywords: "binary decimal hexadecimal octal hex radix",
+    load: () => import("./number-base-converter"),
   },
 ];
