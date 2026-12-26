@@ -13,6 +13,7 @@ import {
   Gauge,
   Grid3x3,
   IdCard,
+  ImagePlus,
   Info,
   Laugh,
   LayoutGrid,
@@ -297,5 +298,13 @@ export const imageTools: ToolEntry[] = [
     icon: FileImage,
     keywords: "decode data uri picture png",
     load: () => import("./base64-to-image"),
+  },
+  {
+    slug: "placeholder-image",
+    name: "Placeholder image",
+    summary: "Make a plain picture at any size.",
+    icon: ImagePlus,
+    keywords: "dummy blank sample mockup generator",
+    load: () => import("./placeholder-image"),
   },
 ];
