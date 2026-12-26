@@ -3,6 +3,7 @@ import {
   KeyRound,
   Link2,
   MessageSquareLock,
+  Network,
   ShieldQuestionMark,
   WholeWord,
 } from "lucide-react";
@@ -59,5 +60,14 @@ export const privacyTools: ToolEntry[] = [
     keywords: "tracking utm fbclid url remove shorten privacy",
     accepts: ["url"],
     load: () => import("./clean-link"),
+  },
+  {
+    slug: "my-ip-address",
+    name: "My IP address",
+    summary: "See the address websites see.",
+    icon: Network,
+    keywords: "what is my ip ipv4 ipv6 public",
+    network: "Asks ipify.org which address you are using.",
+    load: () => import("./my-ip-address"),
   },
 ];
