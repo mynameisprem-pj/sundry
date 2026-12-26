@@ -1,4 +1,5 @@
 import {
+  FilePen,
   FileSpreadsheet,
   FileText,
   FolderArchive,
@@ -62,5 +63,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "xlsx convert spreadsheet export json",
     accepts: ["xlsx"],
     load: () => import("./excel-to-csv"),
+  },
+  {
+    slug: "rename-files",
+    name: "Rename many files",
+    summary: "Give a batch of files new names.",
+    icon: FilePen,
+    keywords: "bulk batch rename photos number",
+    accepts: ["any"],
+    load: () => import("./rename-files"),
   },
 ];
