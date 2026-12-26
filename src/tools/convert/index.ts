@@ -1,6 +1,7 @@
 import {
   Banknote,
   Beaker,
+  Globe,
   LandPlot,
   Ruler,
   Thermometer,
@@ -57,5 +58,13 @@ export const convertTools: ToolEntry[] = [
     icon: Beaker,
     keywords: "litre liter gallon cup ml ounce capacity",
     load: () => import("./volume-converter"),
+  },
+  {
+    slug: "time-zone-converter",
+    name: "Time zone converter",
+    summary: "Find a time that works everywhere.",
+    icon: Globe,
+    keywords: "meeting planner world time est ist gmt utc pst",
+    load: () => import("./time-zone-converter"),
   },
 ];
