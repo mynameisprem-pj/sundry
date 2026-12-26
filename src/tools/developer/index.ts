@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  CodeXml,
   FileCog,
   FileJson,
   FileSpreadsheet,
@@ -119,5 +120,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "yml convert config",
     accepts: ["json", "text"],
     load: () => import("./yaml-and-json"),
+  },
+  {
+    slug: "xml-and-json",
+    name: "XML and JSON",
+    summary: "Tidy XML, or convert either way.",
+    icon: CodeXml,
+    keywords: "format beautify convert soap",
+    accepts: ["text"],
+    load: () => import("./xml-and-json"),
   },
 ];
