@@ -1,4 +1,5 @@
 import {
+  Combine,
   Download,
   FileMusic,
   ImagePlay,
@@ -72,5 +73,14 @@ export const videoTools: ToolEntry[] = [
     icon: MonitorPlay,
     keywords: "capture desktop tutorial video record",
     load: () => import("./screen-recorder"),
+  },
+  {
+    slug: "merge-videos",
+    name: "Join videos",
+    summary: "Put clips together in one video.",
+    icon: Combine,
+    keywords: "merge combine append clips together",
+    accepts: ["video"],
+    load: () => import("./merge-videos"),
   },
 ];
