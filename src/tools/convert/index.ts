@@ -1,6 +1,7 @@
 import {
   Banknote,
   Beaker,
+  CookingPot,
   Gauge,
   Globe,
   HardDrive,
@@ -102,5 +103,13 @@ export const convertTools: ToolEntry[] = [
     icon: SpellCheck,
     keywords: "cheque check amount rupees spell lakh crore",
     load: () => import("./number-to-words"),
+  },
+  {
+    slug: "cooking-converter",
+    name: "Cooking converter",
+    summary: "Cups to grams for each ingredient.",
+    icon: CookingPot,
+    keywords: "recipe cup gram tablespoon baking flour sugar butter",
+    load: () => import("./cooking-converter"),
   },
 ];
