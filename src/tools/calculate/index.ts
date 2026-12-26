@@ -10,6 +10,7 @@ import {
   Clock,
   Flame,
   Goal,
+  GraduationCap,
   Landmark,
   Percent,
   PiggyBank,
@@ -182,5 +183,13 @@ export const calculateTools: ToolEntry[] = [
     icon: ClipboardCheck,
     keywords: "exam result score school grade total subjects",
     load: () => import("./marks-percentage-calculator"),
+  },
+  {
+    slug: "gpa-calculator",
+    name: "GPA and CGPA calculator",
+    summary: "Average your grades by credit.",
+    icon: GraduationCap,
+    keywords: "cgpa sgpa college grade point average semester",
+    load: () => import("./gpa-calculator"),
   },
 ];
