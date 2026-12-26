@@ -17,6 +17,7 @@ import {
   History,
   Link,
   Link2,
+  Network,
   Palette,
   PanelsTopLeft,
   Regex,
@@ -262,5 +263,13 @@ export const developerTools: ToolEntry[] = [
     keywords: "domain mx txt cname nameserver records",
     network: "The domain name is sent to Google Public DNS.",
     load: () => import("./dns-lookup"),
+  },
+  {
+    slug: "subnet-calculator",
+    name: "Subnet calculator",
+    summary: "Work out ranges from an address and prefix.",
+    icon: Network,
+    keywords: "cidr ip mask network range ipv4",
+    load: () => import("./subnet-calculator"),
   },
 ];
