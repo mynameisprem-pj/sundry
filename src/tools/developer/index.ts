@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  Fingerprint,
   Link,
   Regex,
   Ticket,
@@ -61,5 +62,13 @@ export const developerTools: ToolEntry[] = [
     icon: Regex,
     keywords: "regular expression pattern match test",
     load: () => import("./regex-tester"),
+  },
+  {
+    slug: "uuid-generator",
+    name: "UUID generator",
+    summary: "Make unique IDs, one or many.",
+    icon: Fingerprint,
+    keywords: "guid random id v4 v7 unique",
+    load: () => import("./uuid-generator"),
   },
 ];
