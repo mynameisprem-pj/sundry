@@ -2,6 +2,7 @@ import {
   Combine,
   Contrast,
   Crop,
+  FileCog,
   FileDown,
   FileImage,
   FileMinus,
@@ -182,5 +183,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "n-up print booklet handout save paper 2 in 1",
     accepts: ["pdf"],
     load: () => import("./pdf-pages-per-sheet"),
+  },
+  {
+    slug: "pdf-details",
+    name: "PDF details",
+    summary: "See and edit the title, author and more.",
+    icon: FileCog,
+    keywords: "metadata properties author title info size",
+    accepts: ["pdf"],
+    load: () => import("./pdf-details"),
   },
 ];
