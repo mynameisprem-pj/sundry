@@ -1,5 +1,6 @@
 import {
   Combine,
+  Contrast,
   Crop,
   FileDown,
   FileImage,
@@ -162,5 +163,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "margins cut borders crop",
     accepts: ["pdf"],
     load: () => import("./crop-pdf"),
+  },
+  {
+    slug: "grayscale-pdf",
+    name: "Black and white PDF",
+    summary: "Remove colour to save ink.",
+    icon: Contrast,
+    keywords: "grayscale greyscale print ink colour",
+    accepts: ["pdf"],
+    load: () => import("./grayscale-pdf"),
   },
 ];
