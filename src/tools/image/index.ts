@@ -2,6 +2,7 @@ import {
   ClipboardPaste,
   Crop,
   Eraser,
+  EyeOff,
   Gauge,
   IdCard,
   RefreshCcw,
@@ -122,5 +123,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "edit brightness contrast saturation black white grayscale sepia blur picture image effects",
     accepts: ["image"],
     load: () => import("./photo-filters"),
+  },
+  {
+    slug: "blur-image-area",
+    name: "Hide part of an image",
+    summary: "Cover faces, numbers and names before you share.",
+    icon: EyeOff,
+    keywords: "blur pixelate censor redact face picture photo black out",
+    accepts: ["image"],
+    load: () => import("./blur-image-area"),
   },
 ];
