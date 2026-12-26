@@ -1,6 +1,7 @@
 import {
   Combine,
   FileDown,
+  FileImage,
   Split,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -32,5 +33,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "reduce size shrink smaller mb kb email upload",
     accepts: ["pdf"],
     load: () => import("./compress-pdf"),
+  },
+  {
+    slug: "images-to-pdf",
+    name: "Images to PDF",
+    summary: "Turn photos or scans into one PDF.",
+    icon: FileImage,
+    keywords: "jpg png photo picture convert scan document",
+    accepts: ["image"],
+    load: () => import("./images-to-pdf"),
   },
 ];
