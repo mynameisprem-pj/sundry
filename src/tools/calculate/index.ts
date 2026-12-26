@@ -16,6 +16,7 @@ import {
   Goal,
   GraduationCap,
   Landmark,
+  PaintRoller,
   Percent,
   PiggyBank,
   ReceiptIndianRupee,
@@ -236,5 +237,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Box,
     keywords: "geometry circle rectangle triangle cylinder sphere cone surface",
     load: () => import("./area-and-volume-calculator"),
+  },
+  {
+    slug: "tile-and-paint-calculator",
+    name: "Tiles and paint",
+    summary: "Work out how much to buy for a room.",
+    icon: PaintRoller,
+    keywords: "flooring wall room area home renovation litres",
+    load: () => import("./tile-and-paint-calculator"),
   },
 ];
