@@ -1,6 +1,7 @@
 import {
   AlarmClock,
   CalendarClock,
+  CalendarDays,
   CloudSun,
   FerrisWheel,
   Globe,
@@ -123,5 +124,13 @@ export const everydayTools: ToolEntry[] = [
     icon: CalendarClock,
     keywords: "days until event birthday exam new year",
     load: () => import("./countdown-to-date"),
+  },
+  {
+    slug: "printable-calendar",
+    name: "Printable calendar",
+    summary: "Any month, ready to print.",
+    icon: CalendarDays,
+    keywords: "month year print blank planner",
+    load: () => import("./printable-calendar"),
   },
 ];
