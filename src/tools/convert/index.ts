@@ -2,6 +2,7 @@ import {
   Banknote,
   Beaker,
   CookingPot,
+  Footprints,
   Gauge,
   Globe,
   HardDrive,
@@ -120,5 +121,13 @@ export const convertTools: ToolEntry[] = [
     icon: Microwave,
     keywords: "baking gas mark fan air fryer",
     load: () => import("./oven-temperature-converter"),
+  },
+  {
+    slug: "shoe-size-converter",
+    name: "Shoe size converter",
+    summary: "UK, India, US and European sizes.",
+    icon: Footprints,
+    keywords: "shoes size chart us uk eu india cm",
+    load: () => import("./shoe-size-converter"),
   },
 ];
