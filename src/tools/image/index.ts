@@ -5,6 +5,7 @@ import {
   EyeOff,
   Gauge,
   IdCard,
+  Laugh,
   RefreshCcw,
   RotateCw,
   Scaling,
@@ -142,5 +143,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture copyright logo text protect",
     accepts: ["image"],
     load: () => import("./watermark-image"),
+  },
+  {
+    slug: "meme-maker",
+    name: "Meme maker",
+    summary: "Add big captions to a picture.",
+    icon: Laugh,
+    keywords: "add text caption photo image funny",
+    accepts: ["image"],
+    load: () => import("./meme-maker"),
   },
 ];
