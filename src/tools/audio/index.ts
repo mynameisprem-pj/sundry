@@ -1,4 +1,5 @@
 import {
+  AudioWaveform,
   Combine,
   Gauge,
   Mic,
@@ -81,5 +82,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "tempo faster slower key pitch semitone nightcore",
     accepts: ["audio"],
     load: () => import("./audio-speed"),
+  },
+  {
+    slug: "remove-silence",
+    name: "Remove silence",
+    summary: "Cut the empty gaps from a recording.",
+    icon: AudioWaveform,
+    keywords: "gaps pauses podcast lecture shorten",
+    accepts: ["audio"],
+    load: () => import("./remove-silence"),
   },
 ];
