@@ -11,6 +11,7 @@ import {
   IdCard,
   Laugh,
   LayoutGrid,
+  PenTool,
   RefreshCcw,
   RotateCw,
   Scaling,
@@ -211,5 +212,13 @@ export const imageTools: ToolEntry[] = [
     icon: Signature,
     keywords: "sign draw esign autograph handwritten transparent",
     load: () => import("./signature-maker"),
+  },
+  {
+    slug: "whiteboard",
+    name: "Whiteboard",
+    summary: "Sketch and scribble freely.",
+    icon: PenTool,
+    keywords: "draw drawing paint sketch doodle notes board",
+    load: () => import("./whiteboard"),
   },
 ];
