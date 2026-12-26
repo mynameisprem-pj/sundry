@@ -13,6 +13,7 @@ import {
   Clock,
   Divide,
   Flame,
+  Fuel,
   Goal,
   GraduationCap,
   Landmark,
@@ -245,5 +246,13 @@ export const calculateTools: ToolEntry[] = [
     icon: PaintRoller,
     keywords: "flooring wall room area home renovation litres",
     load: () => import("./tile-and-paint-calculator"),
+  },
+  {
+    slug: "fuel-cost-calculator",
+    name: "Fuel cost",
+    summary: "Price a road trip and split it.",
+    icon: Fuel,
+    keywords: "petrol diesel mileage trip travel car gas",
+    load: () => import("./fuel-cost-calculator"),
   },
 ];
