@@ -1,6 +1,7 @@
 import {
   Download,
   Scissors,
+  Shrink,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -23,5 +24,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "cut clip shorten split length",
     accepts: ["video"],
     load: () => import("./trim-video"),
+  },
+  {
+    slug: "compress-video",
+    name: "Compress video",
+    summary: "Shrink a video to send or upload.",
+    icon: Shrink,
+    keywords: "reduce size smaller mb whatsapp email",
+    accepts: ["video"],
+    load: () => import("./compress-video"),
   },
 ];
