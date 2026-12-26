@@ -4,6 +4,7 @@ import {
   MicVocal,
   RefreshCcw,
   Scissors,
+  Volume1,
   Volume2,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -61,5 +62,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "merge combine mp3 songs music joiner",
     accepts: ["audio"],
     load: () => import("./merge-audio"),
+  },
+  {
+    slug: "audio-volume",
+    name: "Change audio volume",
+    summary: "Make a quiet recording louder.",
+    icon: Volume1,
+    keywords: "boost louder booster normalize increase mp3 quiet",
+    accepts: ["audio"],
+    load: () => import("./audio-volume"),
   },
 ];
