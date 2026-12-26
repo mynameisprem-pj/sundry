@@ -15,6 +15,7 @@ import {
   Scissors,
   Shrink,
   VolumeX,
+  Webcam,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -162,5 +163,13 @@ export const videoTools: ToolEntry[] = [
     keywords: "mp4 convert animated",
     accepts: ["image"],
     load: () => import("./gif-to-video"),
+  },
+  {
+    slug: "webcam-recorder",
+    name: "Webcam recorder",
+    summary: "Record yourself with your camera.",
+    icon: Webcam,
+    keywords: "camera video selfie record",
+    load: () => import("./webcam-recorder"),
   },
 ];
