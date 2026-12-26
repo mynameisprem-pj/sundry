@@ -5,6 +5,7 @@ import {
   Percent,
   ReceiptIndianRupee,
   Tag,
+  Users,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -56,5 +57,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Tag,
     keywords: "sale offer price off percent shopping coupon",
     load: () => import("./discount-calculator"),
+  },
+  {
+    slug: "split-bill",
+    name: "Split a bill",
+    summary: "Share a bill and tip between friends.",
+    icon: Users,
+    keywords: "tip restaurant share divide friends dinner",
+    load: () => import("./split-bill"),
   },
 ];
