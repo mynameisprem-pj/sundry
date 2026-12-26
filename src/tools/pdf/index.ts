@@ -3,6 +3,7 @@ import {
   FileDown,
   FileImage,
   FileMinus,
+  FileType,
   Images,
   LayoutGrid,
   PenLine,
@@ -92,5 +93,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "turn sideways landscape portrait",
     accepts: ["pdf"],
     load: () => import("./rotate-pdf"),
+  },
+  {
+    slug: "pdf-to-text",
+    name: "PDF to text",
+    summary: "Copy the words out, even from scans.",
+    icon: FileType,
+    keywords: "extract ocr word convert read copy",
+    accepts: ["pdf"],
+    load: () => import("./pdf-to-text"),
   },
 ];
