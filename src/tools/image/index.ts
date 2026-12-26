@@ -9,6 +9,7 @@ import {
   Scaling,
   ScanText,
   Shrink,
+  SlidersHorizontal,
   Smartphone,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -112,5 +113,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture mirror straighten tilt turn",
     accepts: ["image"],
     load: () => import("./rotate-image"),
+  },
+  {
+    slug: "photo-filters",
+    name: "Photo filters",
+    summary: "Adjust light and colour, or pick a look.",
+    icon: SlidersHorizontal,
+    keywords: "edit brightness contrast saturation black white grayscale sepia blur picture image effects",
+    accepts: ["image"],
+    load: () => import("./photo-filters"),
   },
 ];
