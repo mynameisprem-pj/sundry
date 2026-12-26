@@ -19,6 +19,7 @@ import {
   RotateCw,
   Scaling,
   ScanText,
+  Shapes,
   Shrink,
   Signature,
   SlidersHorizontal,
@@ -249,5 +250,14 @@ export const imageTools: ToolEntry[] = [
     icon: Columns2,
     keywords: "before after difference slider photo",
     load: () => import("./compare-images"),
+  },
+  {
+    slug: "svg-to-png",
+    name: "SVG to PNG",
+    summary: "Turn vector art into a normal picture.",
+    icon: Shapes,
+    keywords: "vector convert jpg webp logo export",
+    accepts: ["svg"],
+    load: () => import("./svg-to-png"),
   },
 ];
