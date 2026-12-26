@@ -1,5 +1,6 @@
 import {
   AlarmClock,
+  CalendarClock,
   CloudSun,
   FerrisWheel,
   Globe,
@@ -114,5 +115,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Globe,
     keywords: "time zones cities now clock",
     load: () => import("./world-clock"),
+  },
+  {
+    slug: "countdown-to-date",
+    name: "Countdown to a date",
+    summary: "Days until a birthday, exam or trip.",
+    icon: CalendarClock,
+    keywords: "days until event birthday exam new year",
+    load: () => import("./countdown-to-date"),
   },
 ];
