@@ -3,6 +3,7 @@ import {
   CaseSensitive,
   Diff,
   LetterText,
+  ListX,
   NotebookPen,
   Replace,
 } from "lucide-react";
@@ -62,5 +63,14 @@ export const textTools: ToolEntry[] = [
     keywords: "search substitute change words regex",
     accepts: ["text"],
     load: () => import("./find-and-replace"),
+  },
+  {
+    slug: "remove-duplicate-lines",
+    name: "Remove duplicate lines",
+    summary: "Keep one of each item in a list.",
+    icon: ListX,
+    keywords: "unique dedupe repeated list",
+    accepts: ["text"],
+    load: () => import("./remove-duplicate-lines"),
   },
 ];
