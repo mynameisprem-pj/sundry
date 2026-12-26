@@ -7,6 +7,7 @@ import {
   FileType,
   Images,
   LayoutGrid,
+  ListOrdered,
   Lock,
   LockOpen,
   PenLine,
@@ -132,5 +133,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "decrypt remove password open bank statement",
     accepts: ["pdf"],
     load: () => import("./unlock-pdf"),
+  },
+  {
+    slug: "number-pdf-pages",
+    name: "Number PDF pages",
+    summary: "Add page numbers to a document.",
+    icon: ListOrdered,
+    keywords: "page numbers footer header",
+    accepts: ["pdf"],
+    load: () => import("./number-pdf-pages"),
   },
 ];
