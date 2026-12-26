@@ -7,6 +7,7 @@ import {
   HardDrive,
   Hourglass,
   LandPlot,
+  Microwave,
   Ruler,
   SpellCheck,
   Thermometer,
@@ -111,5 +112,13 @@ export const convertTools: ToolEntry[] = [
     icon: CookingPot,
     keywords: "recipe cup gram tablespoon baking flour sugar butter",
     load: () => import("./cooking-converter"),
+  },
+  {
+    slug: "oven-temperature-converter",
+    name: "Oven temperature",
+    summary: "Celsius, fan, Fahrenheit and gas mark.",
+    icon: Microwave,
+    keywords: "baking gas mark fan air fryer",
+    load: () => import("./oven-temperature-converter"),
   },
 ];
