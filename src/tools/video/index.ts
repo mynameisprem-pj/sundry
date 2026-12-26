@@ -2,6 +2,7 @@ import {
   Combine,
   Download,
   FileMusic,
+  Gauge,
   ImagePlay,
   MonitorPlay,
   Music,
@@ -112,5 +113,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "audio add replace background song voice",
     accepts: ["video"],
     load: () => import("./replace-video-sound"),
+  },
+  {
+    slug: "video-speed",
+    name: "Video speed",
+    summary: "Speed up or slow down a clip.",
+    icon: Gauge,
+    keywords: "fast slow motion timelapse",
+    accepts: ["video"],
+    load: () => import("./video-speed"),
   },
 ];
