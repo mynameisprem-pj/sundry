@@ -1,4 +1,5 @@
 import {
+  CircleUser,
   ClipboardPaste,
   Crop,
   Eraser,
@@ -182,5 +183,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "instagram square no crop padding border story background photo",
     accepts: ["image"],
     load: () => import("./fit-image-to-shape"),
+  },
+  {
+    slug: "round-corners",
+    name: "Circle and rounded images",
+    summary: "Make a round profile picture or soft corners.",
+    icon: CircleUser,
+    keywords: "circle crop profile avatar photo radius dp",
+    accepts: ["image"],
+    load: () => import("./round-corners"),
   },
 ];
