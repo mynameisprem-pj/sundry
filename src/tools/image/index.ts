@@ -16,6 +16,7 @@ import {
   Scaling,
   ScanText,
   Shrink,
+  Signature,
   SlidersHorizontal,
   Smartphone,
   Stamp,
@@ -202,5 +203,13 @@ export const imageTools: ToolEntry[] = [
     keywords: "beautify mockup browser gradient shadow picture",
     accepts: ["image"],
     load: () => import("./screenshot-frame"),
+  },
+  {
+    slug: "signature-maker",
+    name: "Signature maker",
+    summary: "Sign on screen and save a transparent PNG.",
+    icon: Signature,
+    keywords: "sign draw esign autograph handwritten transparent",
+    load: () => import("./signature-maker"),
   },
 ];
