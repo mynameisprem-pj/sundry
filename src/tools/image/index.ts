@@ -13,6 +13,7 @@ import {
   Info,
   Laugh,
   LayoutGrid,
+  Minimize2,
   PenTool,
   Pipette,
   RefreshCcw,
@@ -259,5 +260,13 @@ export const imageTools: ToolEntry[] = [
     keywords: "vector convert jpg webp logo export",
     accepts: ["svg"],
     load: () => import("./svg-to-png"),
+  },
+  {
+    slug: "shrink-svg",
+    name: "Shrink SVG",
+    summary: "Remove clutter from SVG code.",
+    icon: Minimize2,
+    keywords: "optimize minify svgo vector clean compress code",
+    load: () => import("./shrink-svg"),
   },
 ];
