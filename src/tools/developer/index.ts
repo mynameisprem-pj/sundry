@@ -22,6 +22,7 @@ import {
   PanelsTopLeft,
   Regex,
   Server,
+  ServerCrash,
   SquareStack,
   Tags,
   Ticket,
@@ -271,5 +272,13 @@ export const developerTools: ToolEntry[] = [
     icon: Network,
     keywords: "cidr ip mask network range ipv4",
     load: () => import("./subnet-calculator"),
+  },
+  {
+    slug: "http-status-codes",
+    name: "HTTP status codes",
+    summary: "What each number means.",
+    icon: ServerCrash,
+    keywords: "404 500 301 error list reference",
+    load: () => import("./http-status-codes"),
   },
 ];
