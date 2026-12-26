@@ -13,6 +13,7 @@ import {
   Hash,
   History,
   Link,
+  Palette,
   Regex,
   Ticket,
 } from "lucide-react";
@@ -158,5 +159,13 @@ export const developerTools: ToolEntry[] = [
     icon: CalendarClock,
     keywords: "crontab schedule job expression next run",
     load: () => import("./cron-explainer"),
+  },
+  {
+    slug: "colour-converter",
+    name: "Colour converter",
+    summary: "HEX, RGB, HSL and CMYK, plus shades.",
+    icon: Palette,
+    keywords: "color picker hex rgb hsl cmyk code",
+    load: () => import("./colour-converter"),
   },
 ];
