@@ -8,6 +8,7 @@ import {
   Dices,
   FerrisWheel,
   Globe,
+  Lightbulb,
   ListTodo,
   MessageCircle,
   PencilRuler,
@@ -205,5 +206,13 @@ export const everydayTools: ToolEntry[] = [
     keywords: "script speech video autocue read",
     accepts: ["text"],
     load: () => import("./teleprompter"),
+  },
+  {
+    slug: "screen-light",
+    name: "Screen light and pixel test",
+    summary: "Fill the screen with one colour.",
+    icon: Lightbulb,
+    keywords: "flashlight white screen dead pixel test monitor lamp torch",
+    load: () => import("./screen-light"),
   },
 ];
