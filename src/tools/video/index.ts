@@ -2,6 +2,7 @@ import {
   Download,
   FileMusic,
   ImagePlay,
+  MonitorPlay,
   RefreshCcw,
   Scissors,
   Shrink,
@@ -63,5 +64,13 @@ export const videoTools: ToolEntry[] = [
     keywords: "animated convert loop meme",
     accepts: ["video"],
     load: () => import("./video-to-gif"),
+  },
+  {
+    slug: "screen-recorder",
+    name: "Screen recorder",
+    summary: "Record your screen, a window or a tab.",
+    icon: MonitorPlay,
+    keywords: "capture desktop tutorial video record",
+    load: () => import("./screen-recorder"),
   },
 ];
