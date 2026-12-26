@@ -1,6 +1,7 @@
 import {
   Download,
   FileMusic,
+  ImagePlay,
   RefreshCcw,
   Scissors,
   Shrink,
@@ -53,5 +54,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "format change mp4 webm mov mkv avi",
     accepts: ["video"],
     load: () => import("./convert-video"),
+  },
+  {
+    slug: "video-to-gif",
+    name: "Video to GIF",
+    summary: "Turn a moment into a looping GIF.",
+    icon: ImagePlay,
+    keywords: "animated convert loop meme",
+    accepts: ["video"],
+    load: () => import("./video-to-gif"),
   },
 ];
