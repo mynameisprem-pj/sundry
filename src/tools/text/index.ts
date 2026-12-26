@@ -8,6 +8,7 @@ import {
   FileText,
   Keyboard,
   LetterText,
+  ListPlus,
   ListX,
   NotebookPen,
   Pilcrow,
@@ -158,5 +159,14 @@ export const textTools: ToolEntry[] = [
     icon: Pilcrow,
     keywords: "dummy filler sample text generator",
     load: () => import("./lorem-ipsum"),
+  },
+  {
+    slug: "add-to-lines",
+    name: "Edit every line",
+    summary: "Add bullets, numbers or text to each line.",
+    icon: ListPlus,
+    keywords: "prefix suffix number bullet join comma list",
+    accepts: ["text"],
+    load: () => import("./add-to-lines"),
   },
 ];
