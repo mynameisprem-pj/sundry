@@ -3,6 +3,7 @@ import {
   Crop,
   Eraser,
   Gauge,
+  IdCard,
   RefreshCcw,
   Scaling,
   ScanText,
@@ -92,5 +93,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "ocr extract read picture scan screenshot photo copy hindi",
     accepts: ["image"],
     load: () => import("./image-to-text"),
+  },
+  {
+    slug: "passport-photo",
+    name: "Passport photo",
+    summary: "Crop to visa and passport sizes, with a sheet to print.",
+    icon: IdCard,
+    keywords: "visa id picture 35x45 2x2 print stamp size",
+    accepts: ["image"],
+    load: () => import("./passport-photo"),
   },
 ];
