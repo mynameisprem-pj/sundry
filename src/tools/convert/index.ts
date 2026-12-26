@@ -3,6 +3,7 @@ import {
   Beaker,
   Gauge,
   Globe,
+  HardDrive,
   LandPlot,
   Ruler,
   Thermometer,
@@ -75,5 +76,13 @@ export const convertTools: ToolEntry[] = [
     icon: Gauge,
     keywords: "kmh mph knots velocity",
     load: () => import("./speed-converter"),
+  },
+  {
+    slug: "data-size-converter",
+    name: "Data size converter",
+    summary: "MB, GB, TB and their binary cousins.",
+    icon: HardDrive,
+    keywords: "storage bytes kb mb gb tb mebibyte megabit",
+    load: () => import("./data-size-converter"),
   },
 ];
