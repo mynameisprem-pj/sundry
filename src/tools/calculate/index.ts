@@ -4,6 +4,7 @@ import {
   Landmark,
   Percent,
   ReceiptIndianRupee,
+  Tag,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -47,5 +48,13 @@ export const calculateTools: ToolEntry[] = [
     icon: ReceiptIndianRupee,
     keywords: "tax gst vat india cgst sgst inclusive exclusive",
     load: () => import("./gst-calculator"),
+  },
+  {
+    slug: "discount-calculator",
+    name: "Discount calculator",
+    summary: "See the sale price and what you save.",
+    icon: Tag,
+    keywords: "sale offer price off percent shopping coupon",
+    load: () => import("./discount-calculator"),
   },
 ];
