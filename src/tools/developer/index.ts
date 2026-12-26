@@ -3,6 +3,7 @@ import {
   Braces,
   Code,
   Link,
+  Ticket,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -42,5 +43,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "percent escape encoder decoder uri query",
     accepts: ["text", "url"],
     load: () => import("./url-encoder"),
+  },
+  {
+    slug: "jwt-decoder",
+    name: "JWT decoder",
+    summary: "Read what is inside a token.",
+    icon: Ticket,
+    keywords: "json web token auth claims expiry",
+    accepts: ["text"],
+    load: () => import("./jwt-decoder"),
   },
 ];
