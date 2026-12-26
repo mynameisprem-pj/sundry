@@ -1,4 +1,5 @@
 import {
+  ClipboardPaste,
   Crop,
   Eraser,
   Gauge,
@@ -62,5 +63,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture transparent bg cutout erase png",
     accepts: ["image"],
     load: () => import("./remove-background"),
+  },
+  {
+    slug: "paste-image",
+    name: "Paste image to download",
+    summary: "Paste a copied picture and save it as a file.",
+    icon: ClipboardPaste,
+    keywords: "clipboard screenshot save copy picture photo snip",
+    accepts: ["image"],
+    load: () => import("./paste-image"),
   },
 ];
