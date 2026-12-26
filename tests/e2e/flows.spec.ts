@@ -197,6 +197,22 @@ test("the downloader refuses private addresses, closed sites and other callers",
   expect((await request.get("/api/media?url=https://example.com")).status()).toBe(403);
 });
 
+test("the downloader explains what to do for closed sites", async ({ page }) => {
+  await page.goto("/tools/video-downloader");
+  const link = tool(page).getByLabel("Link to a video, sound or page");
+  await link.fill("https://www.instagram.com/reel/abc/");
+  await expect(tool(page)).toContainText("Instagram does not let other sites save its videos");
+  await expect(tool(page).getByRole("button", { name: "Save the thumbnail" })).toBeHidden();
+  await link.fill("https://youtu.be/dQw4w9WgXcQ");
+  await expect(tool(page)).toContainText("YouTube Studio");
+  await tool(page).getByRole("button", { name: "Save the thumbnail" }).click();
+  await expect(page).toHaveURL("/tools/youtube-thumbnail");
+  await expect(tool(page).getByLabel("YouTube link")).toHaveValue("https://youtu.be/dQw4w9WgXcQ");
+  await page.goto("/tools/video-downloader");
+  await link.fill("https://example.com/clip.mp4");
+  await expect(tool(page).getByRole("button", { name: "Find video" })).toBeVisible();
+});
+
 test("an unknown tool shows a helpful page", async ({ page }) => {
   const response = await page.goto("/tools/no-such-tool");
   expect(response?.status()).toBe(404);
