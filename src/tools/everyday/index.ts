@@ -11,6 +11,7 @@ import {
   ReceiptText,
   ScanQrCode,
   Timer,
+  UsersRound,
   Watch,
   Wifi,
 } from "lucide-react";
@@ -132,5 +133,13 @@ export const everydayTools: ToolEntry[] = [
     icon: CalendarDays,
     keywords: "month year print blank planner",
     load: () => import("./printable-calendar"),
+  },
+  {
+    slug: "team-maker",
+    name: "Team maker",
+    summary: "Split names into fair random teams.",
+    icon: UsersRound,
+    keywords: "random group generator pick names divide",
+    load: () => import("./team-maker"),
   },
 ];
