@@ -16,6 +16,7 @@ import {
   SpellCheck,
   Thermometer,
   Weight,
+  Zap,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -156,5 +157,13 @@ export const convertTools: ToolEntry[] = [
     icon: CircleGauge,
     keywords: "tyre tire psi bar pascal atm",
     load: () => import("./pressure-converter"),
+  },
+  {
+    slug: "energy-converter",
+    name: "Energy converter",
+    summary: "Calories, joules and kilowatt hours.",
+    icon: Zap,
+    keywords: "calorie joule kwh kcal btu",
+    load: () => import("./energy-converter"),
   },
 ];
