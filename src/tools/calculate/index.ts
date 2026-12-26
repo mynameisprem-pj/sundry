@@ -20,6 +20,7 @@ import {
   PaintRoller,
   Percent,
   PiggyBank,
+  PlugZap,
   ReceiptIndianRupee,
   Scale,
   SquareFunction,
@@ -254,5 +255,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Fuel,
     keywords: "petrol diesel mileage trip travel car gas",
     load: () => import("./fuel-cost-calculator"),
+  },
+  {
+    slug: "electricity-cost-calculator",
+    name: "Electricity cost",
+    summary: "See what an appliance costs to run.",
+    icon: PlugZap,
+    keywords: "power bill kwh units appliance ac watt energy",
+    load: () => import("./electricity-cost-calculator"),
   },
 ];
