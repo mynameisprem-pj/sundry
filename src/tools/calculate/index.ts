@@ -19,6 +19,7 @@ import {
   PiggyBank,
   ReceiptIndianRupee,
   Scale,
+  SquareFunction,
   Tag,
   TrendingUp,
   Users,
@@ -218,5 +219,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Binary,
     keywords: "gcd hcf lcm prime factor divisors multiple math",
     load: () => import("./number-facts"),
+  },
+  {
+    slug: "quadratic-solver",
+    name: "Quadratic solver",
+    summary: "Solve ax² + bx + c = 0.",
+    icon: SquareFunction,
+    keywords: "equation roots algebra math",
+    load: () => import("./quadratic-solver"),
   },
 ];
