@@ -6,6 +6,7 @@ import {
   Mic,
   MicOff,
   MicVocal,
+  Radio,
   RefreshCcw,
   Rewind,
   Scissors,
@@ -128,5 +129,13 @@ export const audioTools: ToolEntry[] = [
     icon: Timer,
     keywords: "bpm beat tempo music practice tap",
     load: () => import("./metronome"),
+  },
+  {
+    slug: "tone-generator",
+    name: "Tone generator",
+    summary: "Play any frequency to test speakers or ears.",
+    icon: Radio,
+    keywords: "frequency hz sine hearing speaker sound test",
+    load: () => import("./tone-generator"),
   },
 ];
