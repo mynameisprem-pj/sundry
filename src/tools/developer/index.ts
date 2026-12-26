@@ -3,6 +3,7 @@ import {
   Braces,
   Code,
   Link,
+  Regex,
   Ticket,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -52,5 +53,13 @@ export const developerTools: ToolEntry[] = [
     keywords: "json web token auth claims expiry",
     accepts: ["text"],
     load: () => import("./jwt-decoder"),
+  },
+  {
+    slug: "regex-tester",
+    name: "Regex tester",
+    summary: "Try a pattern and see every match.",
+    icon: Regex,
+    keywords: "regular expression pattern match test",
+    load: () => import("./regex-tester"),
   },
 ];
