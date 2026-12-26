@@ -1,4 +1,5 @@
 import {
+  FileSpreadsheet,
   FileText,
   FolderArchive,
   FolderOpen,
@@ -52,5 +53,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "docx doc document open convert word to pdf text html",
     accepts: ["docx"],
     load: () => import("./word-viewer"),
+  },
+  {
+    slug: "excel-to-csv",
+    name: "Excel to CSV or JSON",
+    summary: "Turn each sheet into plain data.",
+    icon: FileSpreadsheet,
+    keywords: "xlsx convert spreadsheet export json",
+    accepts: ["xlsx"],
+    load: () => import("./excel-to-csv"),
   },
 ];
