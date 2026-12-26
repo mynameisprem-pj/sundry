@@ -5,6 +5,7 @@ import {
   Calculator,
   CalendarPlus,
   CalendarRange,
+  ChartNoAxesCombined,
   Clock,
   Flame,
   Goal,
@@ -164,5 +165,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Clock,
     keywords: "add hours minutes seconds duration total",
     load: () => import("./time-calculator"),
+  },
+  {
+    slug: "profit-margin-calculator",
+    name: "Profit margin",
+    summary: "Set a price or check a margin.",
+    icon: ChartNoAxesCombined,
+    keywords: "markup business selling price cost profit loss",
+    load: () => import("./profit-margin-calculator"),
   },
 ];
