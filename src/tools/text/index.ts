@@ -1,6 +1,7 @@
 import {
   CaseSensitive,
   LetterText,
+  NotebookPen,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -22,5 +23,14 @@ export const textTools: ToolEntry[] = [
     keywords: "uppercase lowercase capital capitalize title sentence camel snake converter",
     accepts: ["text"],
     load: () => import("./change-case"),
+  },
+  {
+    slug: "notepad",
+    name: "Notepad",
+    summary: "Write notes that save themselves.",
+    icon: NotebookPen,
+    keywords: "notes write memo editor online scratchpad",
+    accepts: ["text"],
+    load: () => import("./notepad"),
   },
 ];
