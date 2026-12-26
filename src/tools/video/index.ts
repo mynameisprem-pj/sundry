@@ -8,6 +8,7 @@ import {
   Music,
   Proportions,
   RefreshCcw,
+  Rewind,
   RotateCw,
   Scissors,
   Shrink,
@@ -132,5 +133,14 @@ export const videoTools: ToolEntry[] = [
     keywords: "turn flip mirror sideways",
     accepts: ["video"],
     load: () => import("./rotate-video"),
+  },
+  {
+    slug: "reverse-video",
+    name: "Reverse video",
+    summary: "Play a clip backwards.",
+    icon: Rewind,
+    keywords: "backwards rewind",
+    accepts: ["video"],
+    load: () => import("./reverse-video"),
   },
 ];
