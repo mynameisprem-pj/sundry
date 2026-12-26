@@ -4,6 +4,7 @@ import {
   CalendarDays,
   CloudSun,
   Coins,
+  Dices,
   FerrisWheel,
   Globe,
   ListTodo,
@@ -159,5 +160,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Coins,
     keywords: "toss heads tails random decide",
     load: () => import("./flip-a-coin"),
+  },
+  {
+    slug: "roll-dice",
+    name: "Roll dice",
+    summary: "From four sides to a hundred.",
+    icon: Dices,
+    keywords: "die d20 board game random",
+    load: () => import("./roll-dice"),
   },
 ];
