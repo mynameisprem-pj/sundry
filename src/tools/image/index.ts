@@ -6,6 +6,7 @@ import {
   Gauge,
   IdCard,
   Laugh,
+  LayoutGrid,
   RefreshCcw,
   RotateCw,
   Scaling,
@@ -152,5 +153,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "add text caption photo image funny",
     accepts: ["image"],
     load: () => import("./meme-maker"),
+  },
+  {
+    slug: "collage-maker",
+    name: "Join images",
+    summary: "Put pictures side by side, stacked or in a grid.",
+    icon: LayoutGrid,
+    keywords: "collage merge combine photos pictures together stitch",
+    accepts: ["image"],
+    load: () => import("./collage-maker"),
   },
 ];
