@@ -3,6 +3,7 @@ import {
   Calculator,
   CalendarPlus,
   CalendarRange,
+  Flame,
   Landmark,
   Percent,
   ReceiptIndianRupee,
@@ -92,5 +93,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Scale,
     keywords: "body mass index weight height health",
     load: () => import("./bmi-calculator"),
+  },
+  {
+    slug: "calorie-calculator",
+    name: "Calorie calculator",
+    summary: "Estimate the energy you need each day.",
+    icon: Flame,
+    keywords: "bmr tdee diet weight loss food energy",
+    load: () => import("./calorie-calculator"),
   },
 ];
