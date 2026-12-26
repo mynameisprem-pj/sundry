@@ -1,5 +1,6 @@
 import {
   QrCode,
+  ScanQrCode,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -12,5 +13,14 @@ export const everydayTools: ToolEntry[] = [
     keywords: "generator create barcode wifi upi payment link vcard",
     accepts: ["url", "text"],
     load: () => import("./qr-code-generator"),
+  },
+  {
+    slug: "qr-code-scanner",
+    name: "QR code scanner",
+    summary: "Read a code from your camera or a picture.",
+    icon: ScanQrCode,
+    keywords: "reader scan decode camera barcode",
+    accepts: ["image"],
+    load: () => import("./qr-code-scanner"),
   },
 ];
