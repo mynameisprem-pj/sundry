@@ -14,6 +14,7 @@ import {
   QrCode,
   ReceiptText,
   ScanQrCode,
+  ScrollText,
   Shuffle,
   Timer,
   Trophy,
@@ -195,5 +196,14 @@ export const everydayTools: ToolEntry[] = [
     icon: PencilRuler,
     keywords: "measure cm mm inch length",
     load: () => import("./ruler"),
+  },
+  {
+    slug: "teleprompter",
+    name: "Teleprompter",
+    summary: "Scroll a script while you speak.",
+    icon: ScrollText,
+    keywords: "script speech video autocue read",
+    accepts: ["text"],
+    load: () => import("./teleprompter"),
   },
 ];
