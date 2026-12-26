@@ -1,5 +1,6 @@
 import {
   ArrowRightLeft,
+  Blend,
   Braces,
   CalendarClock,
   Code,
@@ -176,5 +177,13 @@ export const developerTools: ToolEntry[] = [
     icon: Contrast,
     keywords: "color accessibility wcag ratio checker a11y",
     load: () => import("./colour-contrast"),
+  },
+  {
+    slug: "css-gradient",
+    name: "CSS gradient maker",
+    summary: "Blend colours and copy the code.",
+    icon: Blend,
+    keywords: "background generator linear radial conic color",
+    load: () => import("./css-gradient"),
   },
 ];
