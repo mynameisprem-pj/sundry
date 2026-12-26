@@ -1,4 +1,5 @@
 import {
+  FileCode,
   FilePen,
   FileSpreadsheet,
   FileText,
@@ -82,5 +83,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "divide large rows parts",
     accepts: ["csv"],
     load: () => import("./split-csv"),
+  },
+  {
+    slug: "file-to-base64",
+    name: "File to Base64",
+    summary: "Turn any file into text.",
+    icon: FileCode,
+    keywords: "encode data url",
+    accepts: ["any"],
+    load: () => import("./file-to-base64"),
   },
 ];
