@@ -13,6 +13,7 @@ import {
   Laugh,
   LayoutGrid,
   PenTool,
+  Pipette,
   RefreshCcw,
   RotateCw,
   Scaling,
@@ -230,5 +231,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "exif metadata gps location camera remove picture privacy strip",
     accepts: ["image"],
     load: () => import("./photo-details"),
+  },
+  {
+    slug: "pick-colour-from-image",
+    name: "Colours from an image",
+    summary: "Read any pixel and get the main colours.",
+    icon: Pipette,
+    keywords: "color picker palette eyedropper hex rgb photo",
+    accepts: ["image"],
+    load: () => import("./pick-colour-from-image"),
   },
 ];
