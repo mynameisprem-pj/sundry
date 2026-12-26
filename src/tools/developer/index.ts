@@ -4,6 +4,7 @@ import {
   Code,
   Fingerprint,
   Hash,
+  History,
   Link,
   Regex,
   Ticket,
@@ -80,5 +81,13 @@ export const developerTools: ToolEntry[] = [
     keywords: "md5 sha1 sha256 sha512 checksum digest",
     accepts: ["text"],
     load: () => import("./hash-generator"),
+  },
+  {
+    slug: "timestamp-converter",
+    name: "Timestamp converter",
+    summary: "Unix time to dates and back.",
+    icon: History,
+    keywords: "epoch unix time date milliseconds iso",
+    load: () => import("./timestamp-converter"),
   },
 ];
