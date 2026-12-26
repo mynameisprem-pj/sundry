@@ -1,4 +1,5 @@
 import {
+  ListTodo,
   QrCode,
   ScanQrCode,
   Timer,
@@ -40,5 +41,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Watch,
     keywords: "lap time clock race",
     load: () => import("./stopwatch"),
+  },
+  {
+    slug: "to-do-list",
+    name: "To-do list",
+    summary: "A simple list that remembers itself.",
+    icon: ListTodo,
+    keywords: "tasks checklist todo shopping grocery reminder",
+    load: () => import("./to-do-list"),
   },
 ];
