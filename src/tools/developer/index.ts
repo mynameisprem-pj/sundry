@@ -21,6 +21,7 @@ import {
   Palette,
   PanelsTopLeft,
   Regex,
+  Ruler,
   Server,
   ServerCrash,
   SquareStack,
@@ -280,5 +281,13 @@ export const developerTools: ToolEntry[] = [
     icon: ServerCrash,
     keywords: "404 500 301 error list reference",
     load: () => import("./http-status-codes"),
+  },
+  {
+    slug: "px-to-rem",
+    name: "PX to REM",
+    summary: "Convert CSS sizes.",
+    icon: Ruler,
+    keywords: "pixels em vw css unit font",
+    load: () => import("./px-to-rem"),
   },
 ];
