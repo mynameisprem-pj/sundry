@@ -11,6 +11,7 @@ import {
   HardDrive,
   Hourglass,
   LandPlot,
+  Magnet,
   Microwave,
   Plug,
   Ruler,
@@ -174,5 +175,13 @@ export const convertTools: ToolEntry[] = [
     icon: Plug,
     keywords: "watt horsepower kw hp bhp ac ton",
     load: () => import("./power-converter"),
+  },
+  {
+    slug: "force-converter",
+    name: "Force converter",
+    summary: "Newtons, kilogram-force and pounds.",
+    icon: Magnet,
+    keywords: "newton kgf lbf physics",
+    load: () => import("./force-converter"),
   },
 ];
