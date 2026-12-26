@@ -2,6 +2,7 @@ import {
   QrCode,
   ScanQrCode,
   Timer,
+  Watch,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -31,5 +32,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Timer,
     keywords: "countdown alarm kitchen egg minutes clock",
     load: () => import("./timer"),
+  },
+  {
+    slug: "stopwatch",
+    name: "Stopwatch",
+    summary: "Time anything, with laps.",
+    icon: Watch,
+    keywords: "lap time clock race",
+    load: () => import("./stopwatch"),
   },
 ];
