@@ -1,5 +1,6 @@
 import {
   Baby,
+  Binary,
   BriefcaseBusiness,
   Cake,
   Calculator,
@@ -209,5 +210,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Divide,
     keywords: "fractions math mixed number simplify decimal",
     load: () => import("./fraction-calculator"),
+  },
+  {
+    slug: "number-facts",
+    name: "HCF, LCM and prime factors",
+    summary: "Factors and multiples of whole numbers.",
+    icon: Binary,
+    keywords: "gcd hcf lcm prime factor divisors multiple math",
+    load: () => import("./number-facts"),
   },
 ];
