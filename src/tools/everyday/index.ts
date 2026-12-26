@@ -1,5 +1,6 @@
 import {
   AlarmClock,
+  Barcode,
   CalendarClock,
   CalendarDays,
   CloudSun,
@@ -177,5 +178,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Trophy,
     keywords: "points game match counter tally",
     load: () => import("./scoreboard"),
+  },
+  {
+    slug: "barcode-generator",
+    name: "Barcode maker",
+    summary: "EAN, UPC, Code 128 and ISBN.",
+    icon: Barcode,
+    keywords: "generator ean upc product label isbn",
+    load: () => import("./barcode-generator"),
   },
 ];
