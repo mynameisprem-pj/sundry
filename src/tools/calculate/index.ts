@@ -1,6 +1,7 @@
 import {
   Cake,
   Calculator,
+  CalendarRange,
   Landmark,
   Percent,
   ReceiptIndianRupee,
@@ -65,5 +66,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Users,
     keywords: "tip restaurant share divide friends dinner",
     load: () => import("./split-bill"),
+  },
+  {
+    slug: "days-between-dates",
+    name: "Days between dates",
+    summary: "Count days, weeks and working days.",
+    icon: CalendarRange,
+    keywords: "date difference duration count workdays business",
+    load: () => import("./days-between-dates"),
   },
 ];
