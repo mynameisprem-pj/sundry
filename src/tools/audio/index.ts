@@ -1,4 +1,5 @@
 import {
+  Combine,
   Mic,
   MicVocal,
   RefreshCcw,
@@ -51,5 +52,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "dictation voice typing transcribe speak hindi",
     network: "Your browser may send your voice to its own speech service, such as Google or Apple.",
     load: () => import("./speech-to-text"),
+  },
+  {
+    slug: "merge-audio",
+    name: "Join audio",
+    summary: "Put songs or recordings together.",
+    icon: Combine,
+    keywords: "merge combine mp3 songs music joiner",
+    accepts: ["audio"],
+    load: () => import("./merge-audio"),
   },
 ];
