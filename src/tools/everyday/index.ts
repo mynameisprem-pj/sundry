@@ -4,6 +4,7 @@ import {
   ScanQrCode,
   Timer,
   Watch,
+  Wifi,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -49,5 +50,14 @@ export const everydayTools: ToolEntry[] = [
     icon: ListTodo,
     keywords: "tasks checklist todo shopping grocery reminder",
     load: () => import("./to-do-list"),
+  },
+  {
+    slug: "internet-speed-test",
+    name: "Internet speed test",
+    summary: "Check download, upload and delay.",
+    icon: Wifi,
+    keywords: "broadband network mbps ping bandwidth connection",
+    network: "Sends and receives test data with Cloudflare's speed service.",
+    load: () => import("./internet-speed-test"),
   },
 ];
