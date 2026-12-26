@@ -5,6 +5,7 @@ import {
   FileMusic,
   Film,
   Gauge,
+  Image,
   ImagePlay,
   MonitorPlay,
   Music,
@@ -180,5 +181,15 @@ export const videoTools: ToolEntry[] = [
     icon: SwitchCamera,
     keywords: "camera selfie snapshot picture",
     load: () => import("./webcam-photo"),
+  },
+  {
+    slug: "youtube-thumbnail",
+    name: "YouTube thumbnail",
+    summary: "Get the cover picture of a video.",
+    icon: Image,
+    keywords: "download youtube cover image yt",
+    accepts: ["url"],
+    network: "Pictures load from YouTube's image server.",
+    load: () => import("./youtube-thumbnail"),
   },
 ];
