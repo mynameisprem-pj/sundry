@@ -6,6 +6,7 @@ import {
   FolderOpen,
   Sheet,
   Table,
+  TableRowsSplit,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -72,5 +73,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "bulk batch rename photos number",
     accepts: ["any"],
     load: () => import("./rename-files"),
+  },
+  {
+    slug: "split-csv",
+    name: "Split CSV",
+    summary: "Break a long CSV into smaller files.",
+    icon: TableRowsSplit,
+    keywords: "divide large rows parts",
+    accepts: ["csv"],
+    load: () => import("./split-csv"),
   },
 ];
