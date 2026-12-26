@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   Braces,
   Code,
+  FileSpreadsheet,
   Fingerprint,
   Hash,
   History,
@@ -89,5 +90,14 @@ export const developerTools: ToolEntry[] = [
     icon: History,
     keywords: "epoch unix time date milliseconds iso",
     load: () => import("./timestamp-converter"),
+  },
+  {
+    slug: "json-to-csv",
+    name: "JSON to CSV",
+    summary: "Turn a list of objects into a table.",
+    icon: FileSpreadsheet,
+    keywords: "convert export excel flatten",
+    accepts: ["json"],
+    load: () => import("./json-to-csv"),
   },
 ];
