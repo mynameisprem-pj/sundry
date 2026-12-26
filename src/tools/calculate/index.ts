@@ -3,6 +3,7 @@ import {
   Calculator,
   Landmark,
   Percent,
+  ReceiptIndianRupee,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -38,5 +39,13 @@ export const calculateTools: ToolEntry[] = [
     icon: Cake,
     keywords: "birthday date of birth years old dob",
     load: () => import("./age-calculator"),
+  },
+  {
+    slug: "gst-calculator",
+    name: "GST and VAT calculator",
+    summary: "Add tax or take it out of a price.",
+    icon: ReceiptIndianRupee,
+    keywords: "tax gst vat india cgst sgst inclusive exclusive",
+    load: () => import("./gst-calculator"),
   },
 ];
