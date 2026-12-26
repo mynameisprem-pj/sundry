@@ -1,5 +1,6 @@
 import {
   Download,
+  Scissors,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -13,5 +14,14 @@ export const videoTools: ToolEntry[] = [
     accepts: ["url"],
     network: "Sundry's server opens the link and passes the file to you. Nothing is stored.",
     load: () => import("./video-downloader"),
+  },
+  {
+    slug: "trim-video",
+    name: "Trim video",
+    summary: "Keep only the part you need.",
+    icon: Scissors,
+    keywords: "cut clip shorten split length",
+    accepts: ["video"],
+    load: () => import("./trim-video"),
   },
 ];
