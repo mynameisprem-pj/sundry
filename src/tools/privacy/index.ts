@@ -1,6 +1,7 @@
 import {
   FileLock,
   KeyRound,
+  MessageSquareLock,
   ShieldQuestionMark,
   WholeWord,
 } from "lucide-react";
@@ -40,5 +41,13 @@ export const privacyTools: ToolEntry[] = [
     keywords: "encrypt decrypt protect secure aes password",
     accepts: ["any"],
     load: () => import("./encrypt-file"),
+  },
+  {
+    slug: "encrypt-text",
+    name: "Lock a message",
+    summary: "Encrypt text to send it safely.",
+    icon: MessageSquareLock,
+    keywords: "encrypt decrypt secret aes message",
+    load: () => import("./encrypt-text"),
   },
 ];
