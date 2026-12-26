@@ -6,6 +6,7 @@ import {
   Images,
   LayoutGrid,
   PenLine,
+  RotateCw,
   Split,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
@@ -82,5 +83,14 @@ export const pdfTools: ToolEntry[] = [
     keywords: "extract remove pages select",
     accepts: ["pdf"],
     load: () => import("./extract-pdf-pages"),
+  },
+  {
+    slug: "rotate-pdf",
+    name: "Rotate PDF",
+    summary: "Fix pages that are sideways.",
+    icon: RotateCw,
+    keywords: "turn sideways landscape portrait",
+    accepts: ["pdf"],
+    load: () => import("./rotate-pdf"),
   },
 ];
