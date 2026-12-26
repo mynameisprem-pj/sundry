@@ -1,6 +1,7 @@
 import {
   CloudSun,
   ListTodo,
+  MessageCircle,
   QrCode,
   ScanQrCode,
   Timer,
@@ -69,5 +70,13 @@ export const everydayTools: ToolEntry[] = [
     keywords: "forecast temperature rain city",
     network: "Your city, or a rough location, goes to Open-Meteo to get the forecast.",
     load: () => import("./weather"),
+  },
+  {
+    slug: "whatsapp-link",
+    name: "WhatsApp without saving",
+    summary: "Message any number, or make a chat link.",
+    icon: MessageCircle,
+    keywords: "whatsapp direct chat click to chat unsaved number wa.me",
+    load: () => import("./whatsapp-link"),
   },
 ];
