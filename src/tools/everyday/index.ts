@@ -14,6 +14,7 @@ import {
   ScanQrCode,
   Shuffle,
   Timer,
+  Trophy,
   UsersRound,
   Watch,
   Wifi,
@@ -168,5 +169,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Dices,
     keywords: "die d20 board game random",
     load: () => import("./roll-dice"),
+  },
+  {
+    slug: "scoreboard",
+    name: "Scoreboard",
+    summary: "Keep score for any game.",
+    icon: Trophy,
+    keywords: "points game match counter tally",
+    load: () => import("./scoreboard"),
   },
 ];
