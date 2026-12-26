@@ -4,6 +4,7 @@ import {
   Gauge,
   Globe,
   HardDrive,
+  Hourglass,
   LandPlot,
   Ruler,
   Thermometer,
@@ -84,5 +85,13 @@ export const convertTools: ToolEntry[] = [
     icon: HardDrive,
     keywords: "storage bytes kb mb gb tb mebibyte megabit",
     load: () => import("./data-size-converter"),
+  },
+  {
+    slug: "duration-converter",
+    name: "Time unit converter",
+    summary: "Seconds, hours, days and years.",
+    icon: Hourglass,
+    keywords: "seconds minutes hours days weeks convert time",
+    load: () => import("./duration-converter"),
   },
 ];
