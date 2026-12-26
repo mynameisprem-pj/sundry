@@ -16,6 +16,7 @@ import {
   History,
   Link,
   Palette,
+  PanelsTopLeft,
   Regex,
   SquareStack,
   Ticket,
@@ -194,5 +195,14 @@ export const developerTools: ToolEntry[] = [
     icon: SquareStack,
     keywords: "box-shadow generator border radius",
     load: () => import("./css-shadow"),
+  },
+  {
+    slug: "html-viewer",
+    name: "HTML viewer",
+    summary: "Write HTML and see it live.",
+    icon: PanelsTopLeft,
+    keywords: "preview playground run css javascript editor online",
+    accepts: ["text"],
+    load: () => import("./html-viewer"),
   },
 ];
