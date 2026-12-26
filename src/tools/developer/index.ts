@@ -20,6 +20,7 @@ import {
   Network,
   Palette,
   PanelsTopLeft,
+  Proportions,
   Regex,
   Ruler,
   Server,
@@ -289,5 +290,13 @@ export const developerTools: ToolEntry[] = [
     icon: Ruler,
     keywords: "pixels em vw css unit font",
     load: () => import("./px-to-rem"),
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    name: "Aspect ratio",
+    summary: "Find a shape and scale it.",
+    icon: Proportions,
+    keywords: "16:9 resolution width height screen video",
+    load: () => import("./aspect-ratio-calculator"),
   },
 ];
