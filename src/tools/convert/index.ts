@@ -1,6 +1,7 @@
 import {
   Banknote,
   Ruler,
+  Weight,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -21,5 +22,13 @@ export const convertTools: ToolEntry[] = [
     icon: Ruler,
     keywords: "height distance cm feet inch metre meter km mile",
     load: () => import("./length-converter"),
+  },
+  {
+    slug: "weight-converter",
+    name: "Weight converter",
+    summary: "Kilos, pounds, ounces, tola and more.",
+    icon: Weight,
+    keywords: "mass kg lb pound gram ounce stone tola",
+    load: () => import("./weight-converter"),
   },
 ];
