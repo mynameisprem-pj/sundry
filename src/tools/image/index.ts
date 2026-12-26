@@ -1,5 +1,6 @@
 import {
   Crop,
+  Gauge,
   Scaling,
   Shrink,
 } from "lucide-react";
@@ -32,5 +33,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "photo picture reduce size kb mb optimize shrink jpg jpeg whatsapp email",
     accepts: ["image"],
     load: () => import("./compress-image"),
+  },
+  {
+    slug: "image-to-kb",
+    name: "Fit image to a KB limit",
+    summary: "Get a photo under 20, 50 or 100 KB for a form.",
+    icon: Gauge,
+    keywords: "photo reduce size exact 20kb 50kb 100kb form exam upload limit signature",
+    accepts: ["image"],
+    load: () => import("./image-to-kb"),
   },
 ];
