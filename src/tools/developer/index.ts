@@ -6,6 +6,7 @@ import {
   FileCog,
   FileJson,
   FileSpreadsheet,
+  FileType,
   Fingerprint,
   Hash,
   History,
@@ -129,5 +130,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "format beautify convert soap",
     accepts: ["text"],
     load: () => import("./xml-and-json"),
+  },
+  {
+    slug: "json-to-typescript",
+    name: "JSON to TypeScript",
+    summary: "Write the types for your data.",
+    icon: FileType,
+    keywords: "interface types generate ts schema",
+    accepts: ["json"],
+    load: () => import("./json-to-typescript"),
   },
 ];
