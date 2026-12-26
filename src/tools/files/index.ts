@@ -2,6 +2,7 @@ import {
   FolderArchive,
   FolderOpen,
   Sheet,
+  Table,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -32,5 +33,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "xlsx spreadsheet open view read sheet",
     accepts: ["xlsx"],
     load: () => import("./excel-viewer"),
+  },
+  {
+    slug: "csv-viewer",
+    name: "CSV viewer",
+    summary: "Read a CSV as a tidy table.",
+    icon: Table,
+    keywords: "spreadsheet open view table data sort filter",
+    accepts: ["csv"],
+    load: () => import("./csv-viewer"),
   },
 ];
