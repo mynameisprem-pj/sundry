@@ -5,6 +5,7 @@ import {
   CalendarPlus,
   CalendarRange,
   Flame,
+  Goal,
   Landmark,
   Percent,
   PiggyBank,
@@ -128,5 +129,13 @@ export const calculateTools: ToolEntry[] = [
     icon: PiggyBank,
     keywords: "fd fixed deposit savings interest bank investment",
     load: () => import("./compound-interest-calculator"),
+  },
+  {
+    slug: "savings-goal-calculator",
+    name: "Savings goal",
+    summary: "Find out how much to put aside.",
+    icon: Goal,
+    keywords: "save money monthly target budget",
+    load: () => import("./savings-goal-calculator"),
   },
 ];
