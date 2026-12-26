@@ -1,5 +1,6 @@
 import {
   FileLock,
+  Fingerprint,
   KeyRound,
   Link2,
   MessageSquareLock,
@@ -69,5 +70,14 @@ export const privacyTools: ToolEntry[] = [
     keywords: "what is my ip ipv4 ipv6 public",
     network: "Asks ipify.org which address you are using.",
     load: () => import("./my-ip-address"),
+  },
+  {
+    slug: "file-checksum",
+    name: "File checksum",
+    summary: "Check that a download is genuine.",
+    icon: Fingerprint,
+    keywords: "hash md5 sha256 verify integrity",
+    accepts: ["any"],
+    load: () => import("./file-checksum"),
   },
 ];
