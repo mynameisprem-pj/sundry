@@ -6,6 +6,7 @@ import {
   Landmark,
   Percent,
   ReceiptIndianRupee,
+  Scale,
   Tag,
   Users,
 } from "lucide-react";
@@ -83,5 +84,13 @@ export const calculateTools: ToolEntry[] = [
     icon: CalendarPlus,
     keywords: "date calculator subtract weeks months deadline notice period working",
     load: () => import("./add-days-to-date"),
+  },
+  {
+    slug: "bmi-calculator",
+    name: "BMI calculator",
+    summary: "Check your weight for your height.",
+    icon: Scale,
+    keywords: "body mass index weight height health",
+    load: () => import("./bmi-calculator"),
   },
 ];
