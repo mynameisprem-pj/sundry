@@ -7,6 +7,7 @@ import {
   Flame,
   Landmark,
   Percent,
+  PiggyBank,
   ReceiptIndianRupee,
   Scale,
   Tag,
@@ -119,5 +120,13 @@ export const calculateTools: ToolEntry[] = [
     icon: TrendingUp,
     keywords: "mutual fund investment monthly returns wealth step up",
     load: () => import("./sip-calculator"),
+  },
+  {
+    slug: "compound-interest-calculator",
+    name: "Compound interest",
+    summary: "Work out fixed deposit and savings growth.",
+    icon: PiggyBank,
+    keywords: "fd fixed deposit savings interest bank investment",
+    load: () => import("./compound-interest-calculator"),
   },
 ];
