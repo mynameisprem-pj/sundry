@@ -1,5 +1,6 @@
 import {
   Combine,
+  Gauge,
   Mic,
   MicVocal,
   RefreshCcw,
@@ -71,5 +72,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "boost louder booster normalize increase mp3 quiet",
     accepts: ["audio"],
     load: () => import("./audio-volume"),
+  },
+  {
+    slug: "audio-speed",
+    name: "Audio speed and pitch",
+    summary: "Slow a song down or change its key.",
+    icon: Gauge,
+    keywords: "tempo faster slower key pitch semitone nightcore",
+    accepts: ["audio"],
+    load: () => import("./audio-speed"),
   },
 ];
