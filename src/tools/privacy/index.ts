@@ -1,4 +1,5 @@
 import {
+  FileLock,
   KeyRound,
   ShieldQuestionMark,
   WholeWord,
@@ -30,5 +31,14 @@ export const privacyTools: ToolEntry[] = [
     icon: WholeWord,
     keywords: "diceware words password memorable",
     load: () => import("./passphrase-generator"),
+  },
+  {
+    slug: "encrypt-file",
+    name: "Lock a file",
+    summary: "Encrypt any file with a password.",
+    icon: FileLock,
+    keywords: "encrypt decrypt protect secure aes password",
+    accepts: ["any"],
+    load: () => import("./encrypt-file"),
   },
 ];
