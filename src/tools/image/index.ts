@@ -6,6 +6,7 @@ import {
   RefreshCcw,
   Scaling,
   Shrink,
+  Smartphone,
 } from "lucide-react";
 import type { ToolEntry } from "../types";
 
@@ -72,5 +73,14 @@ export const imageTools: ToolEntry[] = [
     keywords: "clipboard screenshot save copy picture photo snip",
     accepts: ["image"],
     load: () => import("./paste-image"),
+  },
+  {
+    slug: "heic-to-jpg",
+    name: "HEIC to JPG",
+    summary: "Open iPhone photos anywhere.",
+    icon: Smartphone,
+    keywords: "iphone apple heif photo convert picture",
+    accepts: ["image"],
+    load: () => import("./heic-to-jpg"),
   },
 ];
