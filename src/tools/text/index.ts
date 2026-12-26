@@ -5,6 +5,7 @@ import {
   CaseSensitive,
   ChartBarDecreasing,
   Diff,
+  Ellipsis,
   FileText,
   FlipHorizontal,
   Keyboard,
@@ -197,5 +198,14 @@ export const textTools: ToolEntry[] = [
     icon: Phone,
     keywords: "nato phonetic alphabet alpha bravo call",
     load: () => import("./spell-out-text"),
+  },
+  {
+    slug: "morse-code",
+    name: "Morse code",
+    summary: "Translate both ways and listen.",
+    icon: Ellipsis,
+    keywords: "translator dots dashes sos decode",
+    accepts: ["text"],
+    load: () => import("./morse-code"),
   },
 ];
