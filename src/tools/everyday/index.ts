@@ -3,6 +3,7 @@ import {
   CalendarClock,
   CalendarDays,
   CloudSun,
+  Coins,
   FerrisWheel,
   Globe,
   ListTodo,
@@ -150,5 +151,13 @@ export const everydayTools: ToolEntry[] = [
     icon: Shuffle,
     keywords: "generator lottery lucky draw pick rng",
     load: () => import("./random-number"),
+  },
+  {
+    slug: "flip-a-coin",
+    name: "Flip a coin",
+    summary: "Heads or tails.",
+    icon: Coins,
+    keywords: "toss heads tails random decide",
+    load: () => import("./flip-a-coin"),
   },
 ];
