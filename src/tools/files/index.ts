@@ -1,4 +1,5 @@
 import {
+  FileText,
   FolderArchive,
   FolderOpen,
   Sheet,
@@ -42,5 +43,14 @@ export const filesTools: ToolEntry[] = [
     keywords: "spreadsheet open view table data sort filter",
     accepts: ["csv"],
     load: () => import("./csv-viewer"),
+  },
+  {
+    slug: "word-viewer",
+    name: "Word viewer",
+    summary: "Read a DOCX, then print or save as PDF.",
+    icon: FileText,
+    keywords: "docx doc document open convert word to pdf text html",
+    accepts: ["docx"],
+    load: () => import("./word-viewer"),
   },
 ];
