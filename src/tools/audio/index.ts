@@ -1,5 +1,6 @@
 import {
   Mic,
+  MicVocal,
   RefreshCcw,
   Scissors,
   Volume2,
@@ -41,5 +42,14 @@ export const audioTools: ToolEntry[] = [
     keywords: "tts read aloud voice speak listen",
     accepts: ["text"],
     load: () => import("./text-to-speech"),
+  },
+  {
+    slug: "speech-to-text",
+    name: "Speech to text",
+    summary: "Talk and watch it turn into words.",
+    icon: MicVocal,
+    keywords: "dictation voice typing transcribe speak hindi",
+    network: "Your browser may send your voice to its own speech service, such as Google or Apple.",
+    load: () => import("./speech-to-text"),
   },
 ];
