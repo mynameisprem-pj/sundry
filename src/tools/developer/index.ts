@@ -20,6 +20,7 @@ import {
   Palette,
   PanelsTopLeft,
   Regex,
+  Server,
   SquareStack,
   Tags,
   Ticket,
@@ -252,5 +253,14 @@ export const developerTools: ToolEntry[] = [
     keywords: "ascii hex decode encode bytes translator",
     accepts: ["text"],
     load: () => import("./text-to-binary"),
+  },
+  {
+    slug: "dns-lookup",
+    name: "DNS lookup",
+    summary: "See the records behind a domain.",
+    icon: Server,
+    keywords: "domain mx txt cname nameserver records",
+    network: "The domain name is sent to Google Public DNS.",
+    load: () => import("./dns-lookup"),
   },
 ];
