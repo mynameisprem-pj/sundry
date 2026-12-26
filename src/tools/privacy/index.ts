@@ -4,6 +4,7 @@ import {
   KeyRound,
   Link2,
   MessageSquareLock,
+  MonitorSmartphone,
   Network,
   ShieldQuestionMark,
   WholeWord,
@@ -79,5 +80,13 @@ export const privacyTools: ToolEntry[] = [
     keywords: "hash md5 sha256 verify integrity",
     accepts: ["any"],
     load: () => import("./file-checksum"),
+  },
+  {
+    slug: "browser-details",
+    name: "Browser details",
+    summary: "What this browser tells websites.",
+    icon: MonitorSmartphone,
+    keywords: "user agent screen resolution system info device support",
+    load: () => import("./browser-details"),
   },
 ];
