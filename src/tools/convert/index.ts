@@ -1,5 +1,6 @@
 import {
   Banknote,
+  Beaker,
   LandPlot,
   Ruler,
   Thermometer,
@@ -48,5 +49,13 @@ export const convertTools: ToolEntry[] = [
     icon: LandPlot,
     keywords: "land plot square feet metre acre hectare gaj sqft",
     load: () => import("./area-converter"),
+  },
+  {
+    slug: "volume-converter",
+    name: "Volume converter",
+    summary: "Litres, gallons, cups and more.",
+    icon: Beaker,
+    keywords: "litre liter gallon cup ml ounce capacity",
+    load: () => import("./volume-converter"),
   },
 ];
