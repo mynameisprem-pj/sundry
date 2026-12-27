@@ -47,6 +47,7 @@
     "lucide-react": "^1.96.0",
     "mammoth": "^1.13.1",
     "marked": "^18.4.4",
+    "mediabunny": "^1.66.8",
     "next": "16.5.3",
     "papaparse": "^5.7.2",
     "pdfjs-dist": "^6.5.438",
