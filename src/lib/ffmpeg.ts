@@ -1,5 +1,6 @@
 import type { FFmpeg } from "@ffmpeg/ffmpeg";
 import type { Output } from "./files";
+import { withTimeLeft, type Report } from "./progress";
 
 let engine: Promise<FFmpeg> | null = null;
 
@@ -19,7 +20,7 @@ interface Job {
   args: (names: string[]) => string[];
   name: string;
   type: string;
-  report: (label: string, value?: number) => void;
+  report: Report;
   /** Extra text files, such as a list of clips to join. */
   extra?: Record<string, string>;
 }
@@ -49,7 +50,8 @@ export async function runFfmpeg({ inputs, args, name, type, report, extra = {} }
     lines.push(message);
     if (lines.length > 60) lines.shift();
   };
-  const onProgress = ({ progress }: { progress: number }) => report("Converting", progress >= 0 && progress <= 1 ? progress : undefined);
+  const show = withTimeLeft(report);
+  const onProgress = ({ progress }: { progress: number }) => show("Converting", progress >= 0 && progress <= 1 ? progress : undefined);
 
   ffmpeg.on("log", onLog);
   ffmpeg.on("progress", onProgress);

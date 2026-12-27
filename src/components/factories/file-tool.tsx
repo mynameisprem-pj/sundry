@@ -20,8 +20,7 @@ import {
   type Values,
 } from "@/components/kit";
 import type { Output } from "@/lib/files";
-
-export type Report = (label: string, value?: number) => void;
+import type { Report } from "@/lib/progress";
 
 interface FileToolConfig<T extends Options> {
   accept?: string;
