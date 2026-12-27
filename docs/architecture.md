@@ -34,6 +34,17 @@ Options such as `range("Quality", 80, 1, 100)` give both the form and its types.
 
 `scripts/copy-vendor.mjs` copies the FFmpeg, PDF.js, Tesseract and MediaPipe files from `node_modules` to `public/vendor` before each build. The app serves them itself, so no third party sees who uses which tool.
 
+## Fast video
+
+FFmpeg in a browser uses one processor core, so a long video could take many minutes. `src/lib/video.ts` avoids that where it can:
+
+1. **Copy** the parts that need not change. Turning an H.264 MP4 into a MOV takes a moment and loses nothing.
+2. **Use the video hardware** through WebCodecs, with [Mediabunny](https://mediabunny.dev) reading and writing the files.
+3. **Let FFmpeg do the sound alone** when the browser can handle the picture but not the sound.
+4. **Fall back to FFmpeg** for everything else, such as AVI files or old browsers.
+
+A fast result is checked before anyone sees it. If its length is wrong, or the encoder stops responding, FFmpeg does the job instead. New video tools should call `renderVideo` and give it both ways.
+
 ## The video downloader
 
 `/api/media` looks for media at a link. `/api/media/file` passes one file through. Because a visitor chooses the address, `src/lib/server/safe-request.ts` guards both:
