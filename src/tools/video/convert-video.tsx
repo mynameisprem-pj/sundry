@@ -4,6 +4,7 @@ import { createFileTool } from "@/components/factories/file-tool";
 import { pick } from "@/components/kit";
 import { EVEN, mp4, runFfmpeg, VIDEO_ACCEPT } from "@/lib/ffmpeg";
 import { renamed } from "@/lib/files";
+import { even, renderVideo, steadyBitrate } from "@/lib/video";
 
 const formats = {
   mp4: { type: "video/mp4", args: mp4(21) },
@@ -21,6 +22,23 @@ export default createFileTool({
   note: "MP4 plays on almost everything.",
   async run([file], { format }, report) {
     const { type, args } = formats[format];
-    return [await runFfmpeg({ inputs: [file], args: ([name]) => ["-i", name, "-vf", EVEN, ...args], name: renamed(file.name, "converted", format), type, report })];
+    const name = renamed(file.name, "converted", format);
+    const slow = (input: string) => ["-i", input, "-vf", EVEN, ...args];
+    if (format === "avi") return [await runFfmpeg({ inputs: [file], args: ([input]) => slow(input), name, type, report })];
+    const needed = format === "webm" ? "vp9" : "avc";
+    return [
+      await renderVideo({
+        file,
+        name,
+        format,
+        picture: (info) => {
+          const size = { width: even(info.width), height: even(info.height) };
+          // Video that is already in the right form is copied, which is instant and loses nothing.
+          return info.codec === needed && size.width === info.width && size.height === info.height ? {} : { ...size, fit: "fill", bitrate: steadyBitrate(info) };
+        },
+        slow,
+        report,
+      }),
+    ];
   },
 });
