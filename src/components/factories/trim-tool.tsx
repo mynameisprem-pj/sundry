@@ -5,6 +5,7 @@ import { Actions, Button, ErrorNote, FileDrop, messageOf, NumberField, Outputs, 
 import { audioChoices, audioFormats, AUDIO_ACCEPT, mp4, runFfmpeg, VIDEO_ACCEPT, type AudioFormat } from "@/lib/ffmpeg";
 import { renamed, type Output } from "@/lib/files";
 import { formatDuration } from "@/lib/format";
+import { even, renderVideo, steadyBitrate } from "@/lib/video";
 
 const tenth = (seconds: number) => Math.round(seconds * 10) / 10;
 
@@ -45,10 +46,29 @@ export function createTrimTool(kind: "video" | "audio") {
       try {
         const output =
           kind === "audio"
-            ? await runFfmpeg({ inputs: [file], args: ([name]) => [...range, "-i", name, "-vn", ...audioFormats[format].args], name: renamed(file.name, "cut", format), type: audioFormats[format].type, report })
+            ? await runFfmpeg({
+                inputs: [file],
+                args: ([name]) => [...range, "-i", name, "-vn", ...audioFormats[format].args],
+                name: renamed(file.name, "cut", format),
+                type: audioFormats[format].type,
+                report,
+              })
             : mode === "fast"
-              ? await runFfmpeg({ inputs: [file], args: ([name]) => [...range, "-i", name, "-c", "copy", "-avoid_negative_ts", "make_zero"], name: renamed(file.name, "cut", same), type: file.type || "video/mp4", report })
-              : await runFfmpeg({ inputs: [file], args: ([name]) => [...range, "-i", name, ...mp4(21)], name: renamed(file.name, "cut", "mp4"), type: "video/mp4", report });
+              ? await runFfmpeg({
+                  inputs: [file],
+                  args: ([name]) => [...range, "-i", name, "-c", "copy", "-avoid_negative_ts", "make_zero"],
+                  name: renamed(file.name, "cut", same),
+                  type: file.type || "video/mp4",
+                  report,
+                })
+              : await renderVideo({
+                  file,
+                  name: renamed(file.name, "cut", "mp4"),
+                  trim: { start, end: stop },
+                  picture: (info) => ({ width: even(info.width), height: even(info.height), fit: "fill", bitrate: steadyBitrate(info) }),
+                  slow: (input) => [...range, "-i", input, ...mp4(21)],
+                  report,
+                });
         setOutputs([output]);
       } catch (problem) {
         setError(messageOf(problem));
