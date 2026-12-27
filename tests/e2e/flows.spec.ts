@@ -178,6 +178,39 @@ for (const slug of ["voice-recorder", "webcam-recorder"]) {
   });
 }
 
+for (const hardware of [true, false]) {
+  test(`videos are changed ${hardware ? "with the video hardware" : "by FFmpeg when the browser has no video encoder"}`, async ({ page }) => {
+    test.setTimeout(90_000);
+    if (!hardware) await page.addInitScript(() => Reflect.deleteProperty(window, "VideoEncoder"));
+    let ffmpeg = false;
+    page.on("request", (request) => (ffmpeg ||= request.url().includes("ffmpeg-core.wasm")));
+    const jobs = [
+      ["rotate-video", 240, 320],
+      ["resize-video", 720, 1280],
+      ["video-speed", 320, 240],
+      ["convert-video", 320, 240],
+      ["trim-video", 320, 240],
+      ["merge-videos", 1280, 720],
+    ] as const;
+    for (const [slug, width, height] of jobs) {
+      ffmpeg = false;
+      await page.goto(`/tools/${slug}`);
+      const input = tool(page).locator('input[type="file"]').first();
+      await input.setInputFiles(slug === "merge-videos" ? [fixture("sample.mp4"), fixture("sample.mp4")] : fixture("sample.mp4"));
+      await tool(page).locator("button.primary.wide").click();
+      const video = tool(page).getByTestId("outputs").locator("video");
+      await expect(video).toBeVisible({ timeout: 30_000 });
+      await expect.poll(() => video.evaluate((element: HTMLVideoElement) => [element.videoWidth, element.videoHeight])).toEqual([width, height]);
+      const seconds = await video.evaluate((element: HTMLVideoElement) => element.duration);
+      expect(seconds, slug).toBeCloseTo({ "video-speed": 1, "merge-videos": 4 }[slug as string] ?? 2, 0);
+      const { bytes } = await saved(page, () => tool(page).getByRole("button", { name: "Download" }).click());
+      expect(bytes.includes("mp4a"), `${slug} keeps its sound`).toBe(true);
+      if (!hardware) expect(ffmpeg, `${slug} used FFmpeg`).toBe(true);
+      else if (slug === "convert-video" || slug === "rotate-video") expect(ffmpeg, `${slug} did not need FFmpeg`).toBe(false);
+    }
+  });
+}
+
 test("theme and pins are remembered", async ({ page }) => {
   await page.goto("/tools/calculator");
   await page.getByRole("button", { name: "Pin", exact: true }).click();
